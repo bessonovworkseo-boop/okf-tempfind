@@ -47,8 +47,8 @@ docs/
     service-professionals.jsonld
     website.jsonld
   server/
-    apache-okf.conf
-    nginx-okf.conf
+    apache-knowledge.conf
+    nginx-knowledge.conf
   site-follow-up.md
 evaluations/
   cases.yaml
