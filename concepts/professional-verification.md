@@ -1,8 +1,8 @@
 ---
 type: Concept
 title: Professional verification on Tempfind
-description: How Tempfind staff manually verify dental professionals' credentials, documents and identity
-  before they can apply to shifts or receive bookings.
+description: How Tempfind staff manually verify dental professionals' credentials, documents and identity before
+  they can apply to shifts or receive bookings.
 resource: https://tempfind.com/help-center/for-clinics/understanding-tempfinds-professional-verification-process/
 tags:
 - verification
@@ -15,74 +15,66 @@ sources:
 - id: verification
   resource: https://tempfind.com/help-center/for-clinics/understanding-tempfinds-professional-verification-process/
   title: Understanding Tempfind's Professional Verification Process
-- id: rdh
-  resource: https://tempfind.com/professionals/registered-dental-hygienist/all-cities/
-  title: Hire Dental Hygienist
+- id: professionals
+  resource: https://tempfind.com/dental-professionals/
+  title: For Dental Professionals
 - id: clinics
   resource: https://tempfind.com/dental-clinics/
-  title: Hire Verified Dental Temps
+  title: For Dental Clinics
+- id: rdh
+  resource: https://tempfind.com/professionals/registered-dental-hygienist/all-cities/
+  title: Hire Registered Dental Hygienists
+- id: da
+  resource: https://tempfind.com/professionals/dental-assistant/all-cities/
+  title: Hire Dental Assistants
 generated:
-  by: claude/okf-restructure
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: Automated reading of the cited public pages on 2026-11-12; no human Tempfind approval implied.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:concepts/professional-verification
 ---
 
 # Professional verification on Tempfind
 
-Every dental professional on Tempfind goes through verification right after registration. Tempfind employees review the submitted documents manually, and the system makes no automatic decisions. Until a professional receives verified status, they cannot apply to jobs or be booked.[^verification][^rdh][^clinics]
+Tempfind reviews the information relevant to each dental professional's eligibility before they can work through the platform. Depending on role and jurisdiction, this may include identity information, professional licences or registrations, certifications and other credentials. Requirements vary by profession and province.[^verification][^professionals][^clinics]
 
-## What does Tempfind check?
+## What do professionals provide?
 
-According to the Help Center:
+- Government ID.
+- Licences, registrations or certifications their role requires.
+- Onboarding, and signed reliability and accountability agreements before booking.
 
-- Professional credentials, certifications and education, supported by documents.
-- Personal identification and security checks, where required for the profession.
-- Authenticity and validity of submitted documents.
-- Skills, clinical experience and work history provided by the professional.
-- Confirmation with educational institutions and regulatory or other organizations, when required.
+A Talent Success Team reviews the documents. Professionals must keep their profile and documents current, and Tempfind may request updates.[^professionals][^clinics][^verification]
 
-According to role pages:
+## What do role pages show?
 
-- A valid licence number is required before a hygienist profile goes live.
-- Verified badges cover government ID, professional licence, police check (when applicable) and certification documents.
+- Hygienists must submit a valid licence number before the profile goes live.
+- Profiles show verified government ID, professional licence verification, police checks when applicable and certification documents.
+- Dental assistant profiles mention Level 1 or Level 2 certification and HARP certification where relevant.[^rdh][^da]
 
-The clinics page also mentions one-on-one onboarding covering reliability, patient care and code of conduct. Whether every professional has an interview is not stated; see [open questions](../governance/open-questions.md).
+## What does verification not cover?
 
-## Who performs verification?
-
-Tempfind staff. The Help Center states the process is fully controlled by employees.
+The Help Center states that verification does not confirm ongoing licensing status, clinical competence, conduct, performance or suitability for an assignment. Clinics should review the profile, credentials, ratings and feedback and confirm required registrations with the relevant regulator.[^verification]
 
 ## How long does verification take?
 
-The site does not state a review timeline.
-
-## What do clinics see after verification?
-
-- Verified badges on the profile.
-- Education, work history, software experience, languages and certifications.
-- Star ratings and number of completed shifts.
-- Hourly rate.
-
-Clinics rate professionals after each completed shift. Professionals can also rate clinics. Clinics submit practice credentials during registration.
-
-## What is the clinic still responsible for?
-
-Clinics remain responsible for their own legal compliance as the party engaging the professional. Tempfind's Terms of Use require users to hold any licensing or certification required for their profession.
+The site does not state a review timeline. Interviews are not described as part of standard verification; see [open questions](../governance/open-questions.md).
 
 ## Related concepts
 
 - [Services for professionals](../products/for-professionals.md)
 - [Services for clinics](../products/for-clinics.md)
 - [Glossary](glossary.md)
-- [Frequently asked questions](../faq/index.md)
+- [Verification FAQ](../faq/verification.md)
 
-[^verification]: Understanding Tempfind's Professional Verification Process, https://tempfind.com/help-center/for-clinics/understanding-tempfinds-professional-verification-process/, checked 2026-11-12.
-[^rdh]: Hire Dental Hygienist, https://tempfind.com/professionals/registered-dental-hygienist/all-cities/, checked 2026-11-12.
-[^clinics]: Hire Verified Dental Temps, https://tempfind.com/dental-clinics/, checked 2026-11-12.
+[^verification]: Understanding Tempfind's Professional Verification Process, https://tempfind.com/help-center/for-clinics/understanding-tempfinds-professional-verification-process/, checked 2026-12-15.
+[^professionals]: For Dental Professionals, https://tempfind.com/dental-professionals/, checked 2026-12-15.
+[^clinics]: For Dental Clinics, https://tempfind.com/dental-clinics/, checked 2026-12-15.
+[^rdh]: Hire Registered Dental Hygienists, https://tempfind.com/professionals/registered-dental-hygienist/all-cities/, checked 2026-12-15.
+[^da]: Hire Dental Assistants, https://tempfind.com/professionals/dental-assistant/all-cities/, checked 2026-12-15.

@@ -27,6 +27,8 @@ FOOTDEF = re.compile(r"^\[\^([^\]\s]+)\]:", re.M)
 URL = re.compile(r"https://tempfind\.com(?:[^\s()<>`|\]]|\([^\s()]*\))*")
 BANNED = re.compile(r"\b(best|leading|number one|#1|guaranteed?|fastest|lowest|premier)\b", re.I)
 NEGATION = re.compile(r"\b(do not|don't|avoid|not repeat)\b", re.I)
+# Policy names that contain a banned word and are quoted from official pages.
+POLICY_TERMS = re.compile(r"\b(?:replacement|placement) guarantee\b", re.I)
 FM = re.compile(r"\A---\r?\n(.*?)\r?\n---(?:\r?\n|$)(.*)", re.S)
 
 
@@ -201,7 +203,7 @@ def inspect(root=ROOT, now=None, crawl=None):
 
             if audience == "public":
                 for i, line in enumerate(body.splitlines(), 1):
-                    if BANNED.search(line) and not NEGATION.search(line):
+                    if BANNED.search(POLICY_TERMS.sub("", line)) and not NEGATION.search(line):
                         errors.append(f"{rel}: marketing wording: {line.strip()[:80]}")
             records[rel] = (meta, body)
 

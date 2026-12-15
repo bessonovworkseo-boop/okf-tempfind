@@ -1,99 +1,92 @@
 ---
 type: Product
 title: Tempfind for dental professionals
-description: How dental professionals join Tempfind for free, set their own rates and availability, apply
-  to shifts and get paid after approved hours.
+description: How dental professionals use Tempfind to find temporary shifts in Canada - free sign-up, own
+  hourly rate, verification, payouts through Stripe Connect and the $3.99 Shift Admin Fee.
 resource: https://tempfind.com/dental-professionals/
 tags:
-- service
 - professionals
-- temp-jobs
-- rdh
-- dental-assistant
+- jobs
+- temporary-shifts
+- payouts
 language: en-CA
 sources:
 - id: professionals
   resource: https://tempfind.com/dental-professionals/
-  title: Find Dental Temp Jobs Near You
-- id: jobs
-  resource: https://tempfind.com/find-a-job/
-  title: Dental Jobs and Temporary Dental Shifts
+  title: For Dental Professionals
 - id: terms
   resource: https://tempfind.com/terms-of-use/
-  title: Terms of Use (Version 4, updated 2026-08-11)
+  title: Terms of Use (Version 5.2, updated 2026-12-01)
 - id: payment
   resource: https://tempfind.com/payment-policy/
-  title: Payment Policy (Version 2.1)
+  title: Payment Policy (Version 3.2, effective 2026-12-01)
+- id: cancellation-pros
+  resource: https://tempfind.com/cancellation-policy-for-professionals/
+  title: Shift Cancellation Policy For Professionals (Version 3.1, effective 2026-12-01)
 generated:
-  by: claude/okf-restructure
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: Automated reading of the cited public pages on 2026-11-12; no human Tempfind approval implied.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:products/for-professionals
 ---
 
 # Tempfind for dental professionals
 
-Dental professionals use Tempfind to find temporary shifts at dental clinics in Canada. Creating a profile and applying to shifts is free. Professionals set their own hourly rate and availability, and clinics pay the platform fees.[^professionals][^jobs][^terms][^payment]
+Dental professionals use Tempfind to find temporary shifts at dental clinics in Ontario, Alberta and British Columbia. Registration, browsing and applying are free and there is no monthly fee. Professionals set their own hourly rate. For bookings confirmed on or after December 1, 2026, a Shift Admin Fee is deducted at payout.[^professionals][^terms][^payment]
 
 ## Who can join?
 
-Roles with job listings: registered dental hygienist, dental assistant, dental receptionist, dentist (DDS, including locum and associate), dental office manager, dental floater and sedation or general nurse (RN).
+Roles: registered dental hygienist, dental assistant, receptionist, dentist (DDS), sedation or general nurse (RN), dental office manager and dental floater.
 
-Eligibility under the Terms of Use:
-
-- At least 18 years old and able to form binding contracts.
-- Canadian citizen, legal resident, or holder of a valid Canadian visa that permits work in Canada.
-- Holds any licensing or certification required for the profession.
-- Resides in a postal code region where Tempfind offers services.
-
-Individual postings may add requirements such as provincial registration, certifications, professional liability coverage or specific experience.
+Professionals must reside or operate in a market Tempfind supports and hold the licences, registrations or certifications their profession requires. Requirements vary by profession and province.[^terms][^professionals]
 
 ## How do I join and start working?
 
-1. Register with name, phone, email, country, address and postal code.
-2. Add skills, experience, education, certifications, languages and resume.
-3. Upload documents for verification. See [Professional verification](../concepts/professional-verification.md).
-4. Set hourly rate and open availability in My Calendar. Calendar Sync is available.
-5. Apply to shifts or accept booking requests from clinics.
+1. Create a free profile.
+2. Upload ID and required credentials. A Talent Success Team reviews them. See [Professional verification](../concepts/professional-verification.md).
+3. Set an hourly rate and availability.
+4. Apply to posted shifts (the clinic's offered rate is shown before applying) or accept direct booking requests (the clinic sees your rate).
 
-## What do professionals control?
-
-- Hourly rate, shown to clinics in search and on applications.
-- Availability and preferred locations.
-- Which shifts to apply to and which booking requests to accept.
+The Tempfind Dental Staffing app on Google Play and the App Store handles availability, bookings, clinic messages, shift history and earnings.[^professionals]
 
 ## Does Tempfind charge professionals?
 
-No. Tempfind states it is free for dental professionals and that professionals keep their earnings. Clinics pay placement or membership fees and the payment handling fee.
+| Item | Cost |
+|---|---|
+| Registration, browsing, applying | Free, no monthly fee |
+| Shift Admin Fee (bookings confirmed on or after December 1, 2026) | $3.99 per payable shift; dentists pay 1.5% of payable compensation |
+| Shifts confirmed before December 1, 2026 | No fee; original e-transfer arrangement |
+
+The fee is deducted at payout. Clinics pay placement or membership fees and the Shift Handling Fee separately.[^professionals][^payment]
 
 ## How and when do professionals get paid?
 
-After a shift, the professional submits hours. The clinic has 24 hours to confirm or dispute them, otherwise hours are auto-approved. After approval, payment is disbursed within 3 to 5 business days according to the Payment Policy. If a professional is sent home early through no fault of their own, they are paid for the scheduled hours. See [Payments and payouts](../policies/payment-policy.md).
+After a shift the professional submits worked hours. The clinic has 24 hours to approve or dispute them; without a response, the hours count as approved. Payouts for bookings on or after December 1, 2026 go through Stripe Connect after a one-time account setup and verification. Timing depends on settlement and banking. See [Payments and payouts](../policies/payment-policy.md).[^professionals]
 
-The professionals landing page mentions payment in about 2 to 3 days; the Payment Policy figure of 3 to 5 business days takes precedence.
+If a clinic cancels 24 hours or less before the shift, the professional receives 50% of the shift's compensation. See [Cancellation rules](../policies/cancellation-policy.md).
 
 ## What happens if a professional cancels?
 
-Cancellations must be made on the platform at least 48 hours before the shift. Short-notice cancellations and no-shows lead to deactivation of booking features. See [Cancellation rules](../policies/cancellation-policy.md).
+Cancellations need at least 48 hours' notice and must be made on the platform. Professionals must keep a reliability rate of at least 75%. Short-notice cancellations, a cancelled first shift and no-shows can lead to suspension.[^cancellation-pros]
 
 ## Is a professional an employee of Tempfind?
 
-No. Tempfind is not an employer of professionals and is not a party to the clinic–professional agreement.
+The Terms of Use state that payment facilitation, booking administration and communications do not by themselves create an employment relationship with Tempfind; the actual classification remains subject to applicable law.[^terms]
 
 ## Related concepts
 
 - [Roles](../concepts/index.md)
 - [Service area](../destinations/cities.md)
 - [Non-circumvention rules](../policies/non-circumvention-policy.md)
-- [Frequently asked questions](../faq/index.md)
+- [Professionals FAQ](../faq/professionals.md)
 
-[^professionals]: Find Dental Temp Jobs Near You, https://tempfind.com/dental-professionals/, checked 2026-11-12.
-[^jobs]: Dental Jobs and Temporary Dental Shifts, https://tempfind.com/find-a-job/, checked 2026-11-12.
-[^terms]: Terms of Use (Version 4, updated 2026-08-11), https://tempfind.com/terms-of-use/, checked 2026-11-12.
-[^payment]: Payment Policy (Version 2.1), https://tempfind.com/payment-policy/, checked 2026-11-12.
+[^professionals]: For Dental Professionals, https://tempfind.com/dental-professionals/, checked 2026-12-15.
+[^terms]: Terms of Use (Version 5.2, updated 2026-12-01), https://tempfind.com/terms-of-use/, checked 2026-12-15.
+[^payment]: Payment Policy (Version 3.2, effective 2026-12-01), https://tempfind.com/payment-policy/, checked 2026-12-15.
+[^cancellation-pros]: Shift Cancellation Policy For Professionals (Version 3.1, effective 2026-12-01), https://tempfind.com/cancellation-policy-for-professionals/, checked 2026-12-15.

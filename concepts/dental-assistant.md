@@ -1,8 +1,8 @@
 ---
 type: Role
 title: Dental assistant on Tempfind
-description: How clinics book temporary Level I and Level II dental assistants on Tempfind and how dental
-  assistants find temp shifts, with verification and rates.
+description: How clinics book temporary Level I and Level II dental assistants on Tempfind and how dental assistants
+  find temp shifts, with verification and rates.
 resource: https://tempfind.com/professionals/dental-assistant/all-cities/
 tags:
 - role
@@ -13,45 +13,47 @@ language: en-CA
 sources:
 - id: hire-da
   resource: https://tempfind.com/professionals/dental-assistant/all-cities/
-  title: Hire Dental Assistants for Your Clinic Today
-- id: jobs-da
-  resource: https://tempfind.com/find-a-job/dental-assistant/all-cities/
-  title: Dental Assistant Jobs and Temp Shifts
+  title: Hire Dental Assistants
+- id: sitemap
+  resource: https://tempfind.com/site-map/
+  title: Site map
 generated:
-  by: claude/okf-restructure
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: Automated reading of the cited public pages on 2026-11-12; no human Tempfind approval
-  implied.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:concepts/dental-assistant
 ---
 
 # Dental assistant on Tempfind
 
-Dental clinics use Tempfind to book dental assistants for temporary chairside or clinical support, and dental assistants use it to find temp shifts. Clinics can filter for Level I or Level II dental assistants depending on the duties of the shift. Dental assistants set their own hourly rate.[^hire-da][^jobs-da]
+Dental clinics use Tempfind to book dental assistants for temporary chairside and clinical support, and dental assistants use it to find temp shifts. Assistant profiles mention Level 1 or Level 2 certification and HARP certification where relevant. Dental assistants set their own hourly rate.[^hire-da][^sitemap]
 
 ## How does a clinic book a temporary dental assistant?
 
-1. Sign up and complete the clinic profile.
-2. Post a shift with date, time, duration, required qualifications and duties, then review applicants and hire one.
-3. Or search the dental assistant pool and book a professional directly.
+1. Create a clinic profile.
+2. Post a shift and choose from applicants, or browse assistant profiles and send a booking request.
 
-Shifts typically last 6 to 8 hours.
+Shifts typically last 6 to 8 hours.[^hire-da]
 
 ## What do dental assistant profiles show?
 
-- Government ID, professional licence and certification checks, plus a police check when applicable.
-- Assistant level and certifications; HARP certification where relevant to the role.
-- Work and education history, years of experience, language self-ratings, ratings and completed shifts.
+- Verified government ID, professional licence verification, police check when applicable and certification documents.
+- Assistant level and certifications, including HARP where relevant.
+- Hourly rate, ratings and completed shifts.
 
 ## How much do temporary dental assistants charge?
 
-Dental assistants set their own rates. Sample profiles on the hiring page show $25 to $35 per hour. These are examples, not platform rates. Clinic fees are separate; see [Clinic plans and fees](../products/pricing.md).
+Dental assistants set their own rates. Profiles shown on the hiring page list $25 to $40 per hour. These are examples, not platform rates. Clinic fees are separate; see [Clinic plans and fees](../products/pricing.md).[^hire-da]
+
+## How many dental assistants are listed?
+
+The hiring page showed 1,345 verified dental assistants on 2026-12-15. This is a search count, not a measure of availability in a given city.[^hire-da]
 
 ## How does a dental assistant find shifts?
 
@@ -63,17 +65,11 @@ Create a free profile, pass verification, set availability and rate, then apply 
 - Jobs page: https://tempfind.com/find-a-job/dental-assistant/all-cities/
 - City pages follow the pattern `/professionals/dental-assistant/<city>/` and `/find-a-job/dental-assistant/<city>/`. See [Service area](../destinations/cities.md).
 
-## Related guides on tempfind.com
-
-- Dental Assistant Salary in Canada: https://tempfind.com/blog/dental-assistant-salary-in-canada-understanding-compensation-in/
-- How to Become a Dental Assistant: https://tempfind.com/blog/how-to-become-a-dental-assistant/
-- What Does a Dental Assistant Do?: https://tempfind.com/blog/what-does-a-dental-assistant-do-job-overview/
-
 ## Related concepts
 
 - [Registered dental hygienist](registered-dental-hygienist.md)
 - [Dental floater](dental-floater.md)
 - [Glossary](glossary.md)
 
-[^hire-da]: Hire Dental Assistants for Your Clinic Today, https://tempfind.com/professionals/dental-assistant/all-cities/, checked 2026-11-12.
-[^jobs-da]: Dental Assistant Jobs and Temp Shifts, https://tempfind.com/find-a-job/dental-assistant/all-cities/, checked 2026-11-12.
+[^hire-da]: Hire Dental Assistants, https://tempfind.com/professionals/dental-assistant/all-cities/, checked 2026-12-15.
+[^sitemap]: Site map, https://tempfind.com/site-map/, checked 2026-12-15.

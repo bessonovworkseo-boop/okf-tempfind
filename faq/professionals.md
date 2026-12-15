@@ -1,53 +1,60 @@
 ---
 type: FAQ
 title: Working on Tempfind FAQ for dental professionals
-description: Questions from dental professionals - who can join, cost, setting rates, finding shifts, employment status.
+description: Working on Tempfind as a dental professional - eligibility, cost, rates, finding shifts, payouts and
+  employment status.
 resource: https://tempfind.com/dental-professionals/
-tags: [faq, professionals, temp-jobs]
+tags:
+- faq
+- professionals
+- temp-jobs
 language: en-CA
 sources:
 - id: professionals
   resource: https://tempfind.com/dental-professionals/
-  title: Find Dental Temp Jobs Near You
+  title: For Dental Professionals
 - id: jobs
   resource: https://tempfind.com/find-a-job/
   title: Dental Jobs and Temporary Dental Shifts
 - id: terms
   resource: https://tempfind.com/terms-of-use/
-  title: Terms of Use (Version 4, updated 2026-08-11)
+  title: Terms of Use (Version 5.2, updated 2026-12-01)
 generated:
-  by: claude/okf-restructure
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: Automated reading of the cited public pages on 2026-11-12; no human Tempfind approval implied.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:faq/professionals
 ---
 
 # Working on Tempfind FAQ for dental professionals
 
 ## Who can register as a professional?
-People aged 18 or older who are Canadian citizens, legal residents or hold a valid Canadian visa permitting work, who hold any licensing or certification their profession requires, and who live in a postal code region Tempfind serves.[^terms]
+People aged 18 or older who can enter binding agreements, reside or operate in a market Tempfind supports and are legally authorized to perform their role, with the credentials it requires.[^terms]
 
 ## Does it cost anything to join?
-No. Creating a profile, applying and accepting shifts is free for professionals.[^professionals]
+Registration, browsing and applying are free and there is no monthly fee. For bookings confirmed on or after December 1, 2026, a $3.99 Shift Admin Fee per payable shift (1.5% for dentists) is deducted at payout.[^professionals]
 
 ## Who sets my hourly rate?
-You do, in your profile. Clinics see it in search and on your applications. Each job posting also lists its offered pay.[^professionals][^jobs]
+You do. Clinics see your rate on direct booking requests. For posted shifts, you see the clinic's offered rate before applying.[^professionals]
 
 ## How do I find shifts?
-Filter the job board by profession, location, dates, job type and hourly rate and apply, or wait for booking requests from clinics that find your profile. Listing types include single-day shifts, ongoing coverage and multi-day assignments.[^jobs]
+Search the job board by profession, location, date, job type and hourly rate and apply, or accept booking requests from clinics that find your profile.[^jobs]
+
+## How do I get paid?
+Through Stripe Connect for bookings confirmed on or after December 1, 2026, after a one-time setup and verification. Clinics have 24 hours to approve or dispute submitted hours.[^professionals]
 
 ## Am I an employee of Tempfind?
-No. The Terms state that Tempfind is not an employer of professionals and not a party to the agreement between a clinic and a professional.[^terms]
+The Terms state that payment facilitation, booking administration and communications through Tempfind do not by themselves create an employment relationship; classification remains subject to applicable law.[^terms]
 
 - [For professionals](../products/for-professionals.md)
 - [Payments FAQ](payments.md)
 
-[^professionals]: Find Dental Temp Jobs Near You, https://tempfind.com/dental-professionals/, checked 2026-11-12.
-[^jobs]: Dental Jobs and Temporary Dental Shifts, https://tempfind.com/find-a-job/, checked 2026-11-12.
-[^terms]: Terms of Use (Version 4, updated 2026-08-11), https://tempfind.com/terms-of-use/, checked 2026-11-12.
+[^professionals]: For Dental Professionals, https://tempfind.com/dental-professionals/, checked 2026-12-15.
+[^jobs]: Dental Jobs and Temporary Dental Shifts, https://tempfind.com/find-a-job/, checked 2026-12-15.
+[^terms]: Terms of Use (Version 5.2, updated 2026-12-01), https://tempfind.com/terms-of-use/, checked 2026-12-15.

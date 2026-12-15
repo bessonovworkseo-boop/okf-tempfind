@@ -1,8 +1,8 @@
 ---
 type: Reference
 title: Tempfind Help Center articles
-description: List of Tempfind Help Center articles for dental clinics and dental professionals, with links
-  to the live pages.
+description: List of Tempfind Help Center articles for dental clinics and dental professionals, with links to the
+  live pages.
 resource: https://tempfind.com/help-center/
 tags:
 - citations
@@ -15,24 +15,24 @@ sources:
   resource: https://tempfind.com/help-center/for-professionals/
   title: Help Topics For Dental Professionals
 generated:
-  by: claude/okf-build
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: URLs returned 200 and were indexable in the 2026-11-12 crawl; titles copied from H1; article
-  bodies not all read.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:citations/help-center
 ---
 
 # Tempfind Help Center articles
 
-The Tempfind Help Center at https://tempfind.com/help-center/ has 45 articles for clinics and 17 for professionals listed here. Some older articles describe direct payment from clinic to professional; the current rule is in the [payment policy](../policies/payment-policy.md).[^help-clinics][^help-pros]
+The Tempfind Help Center at https://tempfind.com/help-center/ has 46 articles for clinics in eight sections; 45 are listed here. The professionals section was reorganized in December 2026 into eight topic sections; the featured articles and sections are listed below. Some older clinic articles, such as "Paying Directly to the Professional", describe rules the current [payment policy](../policies/payment-policy.md) replaces.[^help-clinics][^help-pros]
 
 ## Articles for dental clinics
+
 
 - [Billing and Payment Cycles for Membership Users](https://tempfind.com/help-center/for-clinics/billing-and-payment-cycles-for-membership-users/)
 - [Bulk Shift Invitations: How They Work](https://tempfind.com/help-center/for-clinics/bulk-shift-invitations-how-they-work/)
@@ -77,31 +77,21 @@ The Tempfind Help Center at https://tempfind.com/help-center/ has 45 articles fo
 - [What happens if the Professional did not show up for their shift?](https://tempfind.com/help-center/for-clinics/what-happens-if-the-professional-did-not-show-up-for-their-shift/)
 - [What Happens When a Clinic Cancels a Shift](https://tempfind.com/help-center/for-clinics/what-happens-when-a-clinic-cancels-a-shift/)
 - [What Happens When a Professional Cancels Their Shift](https://tempfind.com/help-center/for-clinics/what-happens-when-a-professional-cancels-their-shift/)
-- [What is Tempfinder fee and how is it billed?](https://tempfind.com/help-center/for-clinics/what-is-tempfind-placement-fee/)
+- [What is Tempfind placement fee and how is it billed?](https://tempfind.com/help-center/for-clinics/what-is-tempfind-placement-fee/)
 - [What Should I Do When a Professional Didn’t Arrive to Their Shift](https://tempfind.com/help-center/for-clinics/what-should-i-do-when-a-professional-didnt-arrive-to-their-shift/)
 
 ## Articles for dental professionals
 
-- [Can I enable SMS notification to my phone?](https://tempfind.com/help-center/for-professionals/can-i-enable-sms-notification-to-my-phone/)
-- [Can I withdraw my job application?](https://tempfind.com/help-center/for-professionals/can-i-withdraw-my-job-application/)
-- [How can edit or change my profile](https://tempfind.com/help-center/for-professionals/how-can-edit-or-change-my-profile/)
-- [How can I cancel my shift?](https://tempfind.com/help-center/for-professionals/how-can-i-cancel-my-shift/)
-- [How can I get more booking requests?](https://tempfind.com/help-center/for-professionals/how-can-i-get-more-booking-requests/)
-- [How can i update my hourly rates?](https://tempfind.com/help-center/for-professionals/how-can-i-update-my-hourly-rates/)
-- [How do I request deletion of my Professional account?](https://tempfind.com/help-center/for-professionals/how-do-i-deactivate-my-professional-account/)
-- [How do I find and apply for shifts?](https://tempfind.com/help-center/for-professionals/how-do-i-find-and-apply-for-shifts/)
-- [How do I get paid after my shift?](https://tempfind.com/help-center/for-professionals/how-do-i-get-paid-after-my-shift/)
-- [How do I know I got accepted for a shift?](https://tempfind.com/help-center/for-professionals/how-do-i-know-i-got-accepted-for-a-shift/)
-- [How do I open availability in My Calendar?](https://tempfind.com/help-center/for-professionals/how-do-i-open-availability-in-my-calendar/)
-- [How do I upload my resume?](https://tempfind.com/help-center/for-professionals/how-do-i-upload-my-resume/)
-- [I'm registered but I cant access my account](https://tempfind.com/help-center/for-professionals/im-registered-but-i-cant-access-my-account/)
-- [What documents do I need to provide during my registration?](https://tempfind.com/help-center/for-professionals/what-documents-do-i-need-to-provide-during-my-registration/)
-- [What is Calendar Sync and how do I activate it?](https://tempfind.com/help-center/for-professionals/what-is-calendar-sync-and-how-do-i-activate-it/)
-- [Why am I receiving booking requests?](https://tempfind.com/help-center/for-professionals/why-am-i-receiving-booking-requests/)
-- [Why I don't see any available jobs on Find a Shift page?](https://tempfind.com/help-center/for-professionals/why-i-dont-see-any-available-jobs-on-find-a-shift-page/)
+- [Applying for Shifts and Managing Your Applications](https://tempfind.com/help-center/for-professionals/applications-and-booking-requests/apply-for-shifts-and-manage-applications/)
+- [Cancelling a Confirmed Shift and Mutually Agreed Cancellations](https://tempfind.com/help-center/for-professionals/cancellations-and-reliability/cancel-a-confirmed-shift-and-mutual-cancellations/)
+- [Finding Ongoing and Recurring Work](https://tempfind.com/help-center/for-professionals/ongoing-and-permanent-work/find-ongoing-and-recurring-work/)
+- [How to Find Available Shifts and Job Opportunities](https://tempfind.com/help-center/for-professionals/finding-work-and-availability/find-available-shifts-and-job-opportunities/)
+- [Setting Up and Verifying Your Stripe Connect Account](https://tempfind.com/help-center/for-professionals/earnings-and-payments/set-up-and-verify-stripe-connect/)
+- [Understanding Payout Stages and Tracking Your Payments](https://tempfind.com/help-center/for-professionals/earnings-and-payments/payout-stages-and-tracking-payments/)
+- [Understanding Your Earnings and Shift Admin Fees](https://tempfind.com/help-center/for-professionals/earnings-and-payments/earnings-and-shift-admin-fees/)
+- [Understanding Your Reliability Score](https://tempfind.com/help-center/for-professionals/cancellations-and-reliability/understanding-your-reliability-rate/)
 
-- [FAQ](../faq/index.md)
-- [Official sources](official-sources.md)
+Topic sections: [Getting Started and Verification](https://tempfind.com/help-center/for-professionals/getting-started-and-verification/), [Finding Work and Availability](https://tempfind.com/help-center/for-professionals/finding-work-and-availability/), [Applications and Booking Requests](https://tempfind.com/help-center/for-professionals/applications-and-booking-requests/), [Working and Completing Shifts](https://tempfind.com/help-center/for-professionals/working-and-completing-shifts/), [Cancellations and Reliability](https://tempfind.com/help-center/for-professionals/cancellations-and-reliability/), [Earnings and Payments](https://tempfind.com/help-center/for-professionals/earnings-and-payments/), [Ongoing and Permanent Work](https://tempfind.com/help-center/for-professionals/ongoing-and-permanent-work/), [Account and Support](https://tempfind.com/help-center/for-professionals/account-and-support/).
 
-[^help-clinics]: Help Topics For Dental Clinics, https://tempfind.com/help-center/for-clinics/, checked 2026-11-12.
-[^help-pros]: Help Topics For Dental Professionals, https://tempfind.com/help-center/for-professionals/, checked 2026-11-12.
+[^help-clinics]: Help Topics For Dental Clinics, https://tempfind.com/help-center/for-clinics/, checked 2026-12-15.
+[^help-pros]: Help Topics For Dental Professionals, https://tempfind.com/help-center/for-professionals/, checked 2026-12-15.

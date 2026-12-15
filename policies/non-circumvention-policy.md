@@ -1,77 +1,85 @@
 ---
 type: Policy
 title: Tempfind non-circumvention rules
-description: Tempfind non-circumvention policy - 12-month restriction on off-platform work, fees for confirmed
-  attempts, and approved ways to continue working together.
+description: Tempfind's non-circumvention rules - 12-month protected period, $5,000 clinic and $1,000 professional
+  circumvention fees, Direct Hire Agency Fees by role, and legitimate ways to keep working together.
 resource: https://tempfind.com/non-circumvention-policy/
 tags:
 - policy
 - non-circumvention
 - direct-hire
-- off-platform
+- fees
 language: en-CA
 sources:
 - id: nc
   resource: https://tempfind.com/non-circumvention-policy/
-  title: Non-Circumvention Policy (Version 1.0, effective 2026-08-11)
+  title: Non-Circumvention Policy (Version 2.0, updated 2026-12-01)
 - id: direct
   resource: https://tempfind.com/direct-recruitment-policy/
-  title: Direct Recruitment Policy
+  title: Direct Recruitment Policy (Version 3.4, updated 2026-12-01)
 generated:
-  by: claude/okf-restructure
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: Automated reading of the cited public pages on 2026-11-12; no human Tempfind approval implied.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:policies/non-circumvention-policy
 ---
 
 # Tempfind non-circumvention rules
 
-Clinics and professionals connected through Tempfind must book and pay temp work through the platform for 12 months after their most recent Tempfind-facilitated interaction. Arranging the same work off-platform is circumvention and carries fees. The policy is Version 1.0, effective August 11, 2026.[^nc][^direct]
+Clinics and professionals connected through Tempfind must book and pay temp work through the platform for 12 months after their most recent Tempfind-facilitated interaction. Arranging the same work off-platform is circumvention and carries fees. The policy is Version 2.0, updated December 1, 2026 (originally effective August 11, 2026).[^nc][^direct]
 
 ## What counts as circumvention?
 
-- Arranging temp work, recurring coverage, direct payment, employment, contracting or other paid work with a Tempfind-connected party outside the platform, unless Tempfind approves it in writing.
-- Doing the same through a third party, another location or an affiliate.
-- Proposing or agreeing to an off-platform arrangement, even if no shift, payment or hire follows.
+- Arranging temp work, recurring coverage, direct payment or employment with a Tempfind-connected party outside the platform, unless Tempfind approves it in writing.
+- Doing the same through affiliates, other locations, related entities or third parties.
+- Soliciting or attempting an off-platform arrangement, even if no shift, payment or hire follows.
 
-Both parties are responsible, even if the other side proposed it.
+Receiving such a proposal is not a violation if the recipient declines and reports it. Relationships that existed before Tempfind are exempt if proven; a prior acquaintance alone does not qualify. Confirmation requires reasonable evidence such as written communications or a substantiated report.
 
-## What is excluded?
-
-Relationships that existed independently before Tempfind involvement. A prior acquaintance alone does not qualify.
-
-## What are the fees?
+## What are the circumvention fees?
 
 | Case | Fee |
 |---|---|
-| Clinic, confirmed attempt with no off-platform engagement | $5,000 per attempt |
-| Professional, confirmed occurrence | $1,000 per occurrence, plus possible suspension or termination |
-| Completed off-platform work | Applicable circumvention fee plus related booking, service or payment fees |
-| Direct hire | Agency fee under the Direct Recruitment Policy; amount not stated on this page |
+| Clinic, confirmed occurrence without a completed off-platform engagement | $5,000 |
+| Professional, confirmed occurrence without a completed off-platform engagement | $1,000, plus possible suspension or termination |
+| Completed off-platform work | Applicable circumvention fee plus recovery of booking, service or payment fees |
+| Direct hire or contractor conversion | Direct Hire Agency Fee (below) |
 
-Confirmation requires reasonable evidence such as written communications or a substantiated report.
+## What are the Direct Hire Agency Fees?
+
+One-time fees paid by the clinic, in Canadian dollars before tax, under the Direct Recruitment Policy:[^direct]
+
+| Role | Fee |
+|---|---|
+| Dental receptionist or administrator | $2,500 |
+| Dental assistant | $3,500 |
+| Registered dental hygienist | $4,500 |
+| Dentist | $5,000 to $10,000, by specialty, experience and requirements |
+| Other roles | Custom quotation |
+
+Subscription plans and DSO agreements may lower these fees. Professionals are not charged.
 
 ## How can a clinic and professional keep working together legitimately?
 
 - Temporary shifts: Direct Booking Request or Favourites.
 - Recurring coverage: Ongoing Assignment Request or [HR Concierge](../products/hr-concierge.md).
-- Permanent hiring: Direct Recruitment process before finalizing, subject to eligibility and the agency fee.
+- Permanent hiring: the Direct Recruitment process before finalizing any hire, with the agency fee.
 
 ## Can a decision be appealed?
 
-Yes, by written appeal within 7 days of notice. An appeal does not lift restrictions automatically.
+Yes, by written request to Tempfind Support within 7 days of notice. An appeal does not lift restrictions automatically.[^nc]
 
 ## Related concepts
 
 - [Clinic plans and fees](../products/pricing.md)
+- [Permanent hiring FAQ](../faq/permanent-hiring.md)
 - [Terms of Use summary](terms-of-service.md)
-- [Services for clinics](../products/for-clinics.md)
 
-[^nc]: Non-Circumvention Policy (Version 1.0, effective 2026-08-11), https://tempfind.com/non-circumvention-policy/, checked 2026-11-12.
-[^direct]: Direct Recruitment Policy, https://tempfind.com/direct-recruitment-policy/, checked 2026-11-12.
+[^nc]: Non-Circumvention Policy (Version 2.0, updated 2026-12-01), https://tempfind.com/non-circumvention-policy/, checked 2026-12-15.
+[^direct]: Direct Recruitment Policy (Version 3.4, updated 2026-12-01), https://tempfind.com/direct-recruitment-policy/, checked 2026-12-15.

@@ -9,7 +9,7 @@
       "name": "How does a clinic book a temporary dental professional?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Two ways. Post a shift and accept one of the applicants, or search the professional pool and send a booking request; the first professional to accept gets the shift. See how it works."
+        "text": "Two ways. Post a shift with role, dates, hours and rate and choose one of the applicants, or browse profiles with availability and send a booking request that the professional accepts. See how it works."
       }
     },
     {
@@ -17,7 +17,7 @@
       "name": "Which roles can a clinic book?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Registered dental hygienists, dental assistants, dental receptionists, dentists (DDS, locum and associate), dental office managers and dental floaters. Sedation or general nurse (RN) booking status is unconfirmed. See concepts."
+        "text": "Dental hygienists, dental assistants, admin staff, locum dentists, sedation nurses, and students and floaters. Availability varies by market. See concepts."
       }
     },
     {
@@ -25,23 +25,23 @@
       "name": "How long is a typical shift?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Role pages state that most shifts run 6 to 8 hours. Clinics set the date, start time and duration, and shorter or longer bookings are possible."
+        "text": "The dental assistant role page states that shifts typically last 6 to 8 hours. Clinics set the date, hours and rate."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a minimum number of shifts?",
+      "name": "Can a clinic post several dates at once?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A clinic can post a single shift or manage ongoing coverage."
+        "text": "Yes. A clinic can post several dates in one shift posting."
       }
     },
     {
       "@type": "Question",
-      "name": "Can a clinic chat with a professional before booking?",
+      "name": "What happens if a booked professional cancels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Tempfind has built-in chat, and the Help Center describes contacting a professional before accepting or booking them."
+        "text": "The shift is reposted automatically; replacement depends on who is available."
       }
     },
     {
@@ -49,23 +49,47 @@
       "name": "Can a clinic book the same professional again?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Clinics can save professionals as favourites and send direct booking requests. Booking a Tempfind-connected professional outside the platform within 12 months breaches the non-circumvention policy."
+        "text": "Yes. Favourites who apply at the listed rate are accepted automatically, and clinics can send direct invitations. Booking a Tempfind-connected professional outside the platform within 12 months breaches the non-circumvention policy."
       }
     },
     {
       "@type": "Question",
-      "name": "How much notice must a professional give to cancel?",
+      "name": "Is there a minimum number of shifts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At least 48 hours before the shift start, through the platform, with a valid reason. Cancelling by phone, text or email counts as a no-show."
+        "text": "No. Pay Per Hire charges per booked shift with no monthly fee."
       }
     },
     {
       "@type": "Question",
-      "name": "What happens after a short-notice cancellation or no-show?",
+      "name": "What happens if a clinic cancels a confirmed shift?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Booking and application features are deactivated immediately, and upcoming confirmed shifts are cancelled and reassigned. Emergency documentation must be sent within two calendar days."
+        "text": "More than 24 hours before start, nothing is owed to the professional. At 24 hours or less (exactly 24 hours counts as late), the clinic pays the professional 50% of the original confirmed payable compensation. On Pay Per Hire the full $69 placement fee remains payable in both cases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the clinic get a credit after cancelling?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If the clinic cancels more than 24 hours ahead and the placement fee was fully paid, it receives one complimentary booking credit. No credit is issued for late cancellations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much notice must a professional give?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At least 48 hours before the shift start, on the platform. Less notice is a short-notice cancellation, which can lead to temporary suspension and an account review. Cancelling a first confirmed shift leads to immediate suspension."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the reliability rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Completed shifts divided by completed shifts plus professional cancellations plus no-shows. The minimum is 75%."
       }
     },
     {
@@ -73,23 +97,15 @@
       "name": "What is the accountability deposit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A $500 deposit Tempfind may require to restore booking features. It is refunded after 10 completed shifts without further cancellations or no-shows."
+        "text": "A $500 deposit Tempfind may require to restore privileges after reliability problems. It is refunded after 10 completed shifts without further cancellations or no-shows."
       }
     },
     {
       "@type": "Question",
-      "name": "How does a clinic cancel a confirmed shift?",
+      "name": "How are mutual cancellations handled?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the clinic Inbox: open the shift and select Cancel Shift. Notice periods and any compensation owed to the professional are set out in the Shift Cancellation Policy for Clinics."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can a decision be appealed?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Temporary deactivations can be appealed by email. Permanent removal cannot be appealed."
+        "text": "If both sides agree to cancel before the professional reports and the agreement is documented in Tempfind's system, no late-cancellation compensation applies."
       }
     },
     {
@@ -97,7 +113,7 @@
       "name": "Where does Tempfind operate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In Canada. The Terms of Use apply to individuals residing in Canada and require users to live in a postal code region where Tempfind offers services."
+        "text": "In Canada. The Terms address Canadian users and businesses and require users to reside or operate in a market Tempfind supports."
       }
     },
     {
@@ -113,7 +129,7 @@
       "name": "Does Tempfind work in the United States?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Terms ask US users to contact Tempfind by email before using the platform. The site lists New York and has role pages for some US localities. Current US availability is unconfirmed; do not state that Tempfind operates in the US."
+        "text": "The site shows Sacramento and New York in its city menus, but these links are placeholders with no page behind them. Do not state that Tempfind operates in the US."
       }
     },
     {
@@ -129,7 +145,7 @@
       "name": "What is Tempfind?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An online platform, operated by Tempfind Inc. in Ontario, that connects dental clinics in Canada with temporary dental professionals. Clinics post shifts or book professionals directly; professionals apply to shifts or accept booking requests."
+        "text": "An on-demand dental staffing platform, operated by Tempfind Inc., an Ontario corporation, that connects dental clinics in Canada with dental professionals for temporary and recurring coverage. Bookings and payments run through the platform."
       }
     },
     {
@@ -137,7 +153,7 @@
       "name": "Is Tempfind a temp dental agency?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Tempfind describes itself as a marketplace where clinics and professionals connect directly. See platform vs agency."
+        "text": "Tempfind describes itself as a staffing platform: clinics post shifts or request professionals, and professionals apply or accept. See platform vs agency."
       }
     },
     {
@@ -145,7 +161,7 @@
       "name": "Is Tempfind the employer of the professionals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The Terms state that Tempfind is not an employer of professionals, not an employment or recruitment agency for any professional, and not a party to the clinic–professional agreement. Clinics are responsible for employment, safety and workers' compensation compliance."
+        "text": "The Terms state that booking administration, payment facilitation and communications through Tempfind do not by themselves create an employment relationship; classification remains subject to applicable law."
       }
     },
     {
@@ -153,7 +169,7 @@
       "name": "Who founded Tempfind?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The About Us page lists Igor Shekaroff, Co-Founder and CEO, and Aleksandra Kovtanuka, Co-Founder and Director of Recruitment."
+        "text": "The About Us page lists Igor Shekaroff, Co-Founder and CEO, and Aleksandra Kovtanuka, Co-Founder and Director of Talent Development."
       }
     },
     {
@@ -161,7 +177,7 @@
       "name": "Who is Tempfind for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dental clinics, including multi-location practices and DSOs, and dental professionals: hygienists, assistants, receptionists, dentists, office managers, floaters and nurses."
+        "text": "Dental clinics, including multi-location practices and DSOs, and dental professionals: hygienists, assistants, receptionists and admin staff, dentists, office managers, floaters and sedation nurses."
       }
     },
     {
@@ -169,15 +185,15 @@
       "name": "How do clinics pay for shifts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By credit card through Tempfind, processed by Stripe. Under the current Payment Policy, all clinics use Tempfind card processing from January 1, 2026. Tempfind does not store card details."
+        "text": "Through Tempfind, by credit card or another method Tempfind approves, processed by Stripe or another authorized provider. Prices are in Canadian dollars and exclude taxes."
       }
     },
     {
       "@type": "Question",
-      "name": "Can a clinic pay a professional directly by e-transfer or cheque?",
+      "name": "Can a clinic pay a professional directly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The HR Concierge page states that e-transfer and cheque payments to professionals are not allowed, and the Payment Policy routes all clinic payments through Tempfind. Some older Help Center articles still describe direct payment; the policy takes precedence."
+        "text": "No. Direct payments between clinics and professionals are prohibited unless Tempfind approves them in writing. Some older Help Center articles still describe direct payment; the Payment Policy takes precedence."
       }
     },
     {
@@ -185,15 +201,15 @@
       "name": "When do professionals get paid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The professional submits hours after the shift. The clinic has 24 hours to confirm or dispute them, otherwise they are auto-approved. Payment is disbursed within 3 to 5 business days after approval."
+        "text": "The professional submits hours after the shift. The clinic has 24 hours to approve or dispute them; without a response, they count as approved. For bookings confirmed on or after December 1, 2026, payouts go through Stripe Connect after a one-time setup and verification, and timing depends on settlement and banking. Earlier bookings keep their e-transfer arrangement."
       }
     },
     {
       "@type": "Question",
-      "name": "What if a professional is sent home early?",
+      "name": "Is anything deducted from a professional's pay?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If it is not the professional's fault, they are paid for the scheduled hours."
+        "text": "For bookings confirmed on or after December 1, 2026, a $3.99 Shift Admin Fee per payable shift (1.5% for dentists) is deducted at payout."
       }
     },
     {
@@ -201,7 +217,15 @@
       "name": "How are billing disputes handled?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Clinics report billing disputes within 10 business days of the charge date, and Tempfind aims to respond within 10 business days. Unauthorized chargebacks may lead to suspension."
+        "text": "Clinics report disputed charges within 10 business days of the transaction, and Tempfind aims to respond within 10 business days. Improper chargebacks may lead to an account review."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a booking credit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When a clinic cancels a fully paid Pay Per Hire booking, it gets one single-use complimentary booking credit with no cash value."
       }
     },
     {
@@ -209,23 +233,31 @@
       "name": "Can a clinic hire a Tempfind professional permanently?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through HR Concierge and the Direct Recruitment Policy, which carries a one-time agency fee based on role and experience. The amount is not published on the pages reviewed."
+        "text": "Yes, through the Direct Recruitment Policy: immediate permanent placement, temp-to-permanent through HR Concierge, or enterprise recruitment for DSOs. A one-time Direct Hire Agency Fee applies."
       }
     },
     {
       "@type": "Question",
-      "name": "What is HR Concierge?",
+      "name": "How much is the Direct Hire Agency Fee?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An assisted matching service for recurring weekly shifts, short-term contracts and direct hires. Tempfind interviews and shortlists candidates, the clinic interviews them and runs a trial shift. It is included in the Business and Enterprise plans. See HR Concierge."
+        "text": "In Canadian dollars before tax: $2,500 for a dental receptionist or administrator, $3,500 for a dental assistant, $4,500 for a registered dental hygienist, $5,000 to $10,000 for a dentist; other roles are quoted individually. Subscription plans and DSO agreements may lower the fee. Professionals pay no fee."
       }
     },
     {
       "@type": "Question",
-      "name": "What if Tempfind finds no candidates?",
+      "name": "How does temp-to-permanent work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If Tempfind cannot present viable candidates within 30 days, it cancels the membership and refunds one month, unless the clinic booked other temps through the platform in that period."
+        "text": "Through HR Concierge: a paid trial shift, 60 to 90 days of recurring coverage, then a permanent offer if both sides agree. HR Concierge is included with Business Unlimited and Network Enterprise."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if a permanent hire leaves early?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "After the full HR Concierge evaluation, a 60-day replacement guarantee applies: if the hire resigns or is dismissed for cause within 60 days, Tempfind provides one replacement without an extra fee. Hiring right after the trial shift waives it. It is not a refund."
       }
     },
     {
@@ -233,7 +265,7 @@
       "name": "Can a clinic hire a temp it met on Tempfind outside the platform?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not within 12 months of the last Tempfind-facilitated interaction. Off-platform arrangements breach the Non-Circumvention Policy; a confirmed attempt by a clinic carries a $5,000 fee. Relationships that existed before Tempfind are excluded."
+        "text": "Not within 12 months of the last Tempfind-facilitated interaction. Off-platform arrangements breach the Non-Circumvention Policy; a confirmed clinic occurrence carries a $5,000 fee."
       }
     },
     {
@@ -241,7 +273,7 @@
       "name": "Do role pages say the platform is temporary only?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Self-serve booking is for temporary coverage; long-term and permanent hiring goes through HR Concierge."
+        "text": "The self-serve job board and role pages describe temporary staffing; permanent hiring goes through HR Concierge and the Direct Recruitment Policy. See open questions."
       }
     },
     {
@@ -249,7 +281,7 @@
       "name": "How much does Tempfind cost for clinics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pay Per Shift costs $49 per completed shift with no subscription. Business costs $149 per month per location with a 12-month term and no placement fees. Enterprise is priced individually for multi-location practices and DSOs. See pricing."
+        "text": "Pay Per Hire costs $69 per booked shift with no monthly fee. Business Unlimited costs $149 per clinic per month with unlimited bookings and no per-shift fee; extra locations are $129 per month each. Network Enterprise starts at $1,290 per month for up to 10 locations. Prices are in Canadian dollars before tax. See pricing."
       }
     },
     {
@@ -257,23 +289,31 @@
       "name": "Is there an extra fee on each shift?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. A payment handling fee of 3.9% of the shift total applies to shifts paid through Tempfind. A 7-hour shift at $50 per hour ($350) carries $13.65."
+        "text": "Yes. Clinics pay a Shift Handling Fee of 3.9% of the professional's confirmed payable compensation. A 7-hour shift at $50 per hour ($350) carries $13.65."
       }
     },
     {
       "@type": "Question",
-      "name": "Is Tempfind free for dental professionals?",
+      "name": "Is professional pay included in the plan price?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Professionals pay nothing to create a profile, apply or accept shifts. Clinics pay the platform fees."
+        "text": "No. Plan prices cover Tempfind fees only; professional pay is set per shift and charged separately."
       }
     },
     {
       "@type": "Question",
-      "name": "When does a monthly plan make sense?",
+      "name": "When is Business Unlimited cheaper than Pay Per Hire?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The pricing page suggests a monthly plan when a clinic expects roughly 20 or more temporary hires per year."
+        "text": "From 3 shifts a month, according to the pricing page: 3 shifts at $69 is $207, compared with $149."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do dental professionals pay anything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Registration, browsing and applying are free. For bookings confirmed on or after December 1, 2026, a Shift Admin Fee of $3.99 per payable shift (1.5% of payable compensation for dentists) is deducted at payout."
       }
     },
     {
@@ -281,7 +321,7 @@
       "name": "Can a clinic cancel a Business plan early?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with an early cancellation fee: $298 in months 1 to 10, $149 in month 11 and none from month 12. Plans auto-renew unless cancelled at least 30 days before renewal."
+        "text": "Yes, with an early termination fee: $298 in months 1 to 10, $149 in month 11 and none from month 12. Renewal cancellations must be submitted at least 30 days before renewal."
       }
     },
     {
@@ -289,7 +329,7 @@
       "name": "Are fees refundable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Membership fees, shift payments and handling fees are non-refundable, except as required by law."
+        "text": "Subscription fees, placement fees and Shift Handling Fees are non-refundable unless the policy, an agreement or the law requires otherwise."
       }
     },
     {
@@ -297,7 +337,7 @@
       "name": "Who can register as a professional?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "People aged 18 or older who are Canadian citizens, legal residents or hold a valid Canadian visa permitting work, who hold any licensing or certification their profession requires, and who live in a postal code region Tempfind serves."
+        "text": "People aged 18 or older who can enter binding agreements, reside or operate in a market Tempfind supports and are legally authorized to perform their role, with the credentials it requires."
       }
     },
     {
@@ -305,7 +345,7 @@
       "name": "Does it cost anything to join?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Creating a profile, applying and accepting shifts is free for professionals."
+        "text": "Registration, browsing and applying are free and there is no monthly fee. For bookings confirmed on or after December 1, 2026, a $3.99 Shift Admin Fee per payable shift (1.5% for dentists) is deducted at payout."
       }
     },
     {
@@ -313,7 +353,7 @@
       "name": "Who sets my hourly rate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You do, in your profile. Clinics see it in search and on your applications. Each job posting also lists its offered pay."
+        "text": "You do. Clinics see your rate on direct booking requests. For posted shifts, you see the clinic's offered rate before applying."
       }
     },
     {
@@ -321,7 +361,15 @@
       "name": "How do I find shifts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Filter the job board by profession, location, dates, job type and hourly rate and apply, or wait for booking requests from clinics that find your profile. Listing types include single-day shifts, ongoing coverage and multi-day assignments."
+        "text": "Search the job board by profession, location, date, job type and hourly rate and apply, or accept booking requests from clinics that find your profile."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get paid?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Through Stripe Connect for bookings confirmed on or after December 1, 2026, after a one-time setup and verification. Clinics have 24 hours to approve or dispute submitted hours."
       }
     },
     {
@@ -329,7 +377,7 @@
       "name": "Am I an employee of Tempfind?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The Terms state that Tempfind is not an employer of professionals and not a party to the agreement between a clinic and a professional."
+        "text": "The Terms state that payment facilitation, booking administration and communications through Tempfind do not by themselves create an employment relationship; classification remains subject to applicable law."
       }
     },
     {
@@ -337,7 +385,7 @@
       "name": "How do I contact Tempfind?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use the contact form at https://tempfind.com/contact-us/ or email info@tempfind.com. The site shows two phone numbers, 1-877-455-3513 and 416-839-6682; the site does not say which is the primary support line."
+        "text": "Call +1 877-455-3513, email info@tempfind.com or use the contact form at https://tempfind.com/contact-us/. The contact page also lets clinics, dental networks and professionals book a call. See Contact information."
       }
     },
     {
@@ -353,7 +401,7 @@
       "name": "What support do plans include?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "All clinic plans include email and chat support. Business and Enterprise get priority support, and Enterprise adds dedicated account management."
+        "text": "Pay Per Hire includes guided onboarding and fill support. Business Unlimited adds a dedicated Clinic Success Manager. Network Enterprise adds dedicated regional and clinic support."
       }
     },
     {
@@ -361,7 +409,7 @@
       "name": "Is there a mobile app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, on the Apple App Store and Google Play."
+        "text": "Yes: Tempfind Dental Staffing on the Apple App Store and Google Play."
       }
     },
     {
@@ -369,23 +417,31 @@
       "name": "Are professionals on Tempfind verified?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. After registration, Tempfind staff manually review each professional's documents. Until a professional is verified, they cannot apply to jobs or be booked."
+        "text": "Tempfind reviews information relevant to each professional's eligibility. Depending on role and jurisdiction, this may include identity information, licences or registrations, certifications and other credentials."
       }
     },
     {
       "@type": "Question",
-      "name": "What is checked?",
+      "name": "What do professionals submit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Credentials, certifications and education with supporting documents, document authenticity, and identity and security checks where the profession requires them. Role pages state that hygienists must submit a valid licence number and that verified badges cover government ID, professional licence, police check when applicable, and certification documents."
+        "text": "ID and the credentials their role requires, such as a licence or registration. A Talent Success Team reviews them. Professionals also complete onboarding and sign reliability and accountability agreements before booking."
       }
     },
     {
       "@type": "Question",
-      "name": "Is verification automated?",
+      "name": "Is a licence number required?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The Help Center states that verification is controlled by Tempfind employees and that the system makes no automatic decisions."
+        "text": "For hygienists, the role page states that a valid licence number must be submitted before the profile goes live."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does verification confirm competence?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The Help Center states that verification does not confirm ongoing licensing status, clinical competence, conduct or suitability for an assignment. Clinics should review profiles, ratings and feedback and confirm registrations with the regulator."
       }
     },
     {
@@ -394,22 +450,6 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tempfind does not publish a timeline."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do clinics judge quality after a shift?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Clinics rate professionals after each completed shift, and profiles show star ratings and completed-shift counts. Professionals can also rate clinics."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who must hold a licence?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Every user must hold the licensing or certification their profession requires, under the Terms of Use."
       }
     }
   ]

@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from export_public import export  # noqa: E402
 from validate import inspect, split  # noqa: E402
 
-NOW = datetime(2026, 11, 12, 15, 0, tzinfo=timezone.utc)
+NOW = datetime(2026, 12, 15, 16, 0, tzinfo=timezone.utc)
 
 
 class ExportTests(unittest.TestCase):
@@ -55,7 +55,7 @@ class ExportTests(unittest.TestCase):
         self.assertIn("competitors/tempstars.md", manifest["excluded"])
 
     def test_stale_records_drop_out(self):
-        later = datetime(2027, 1, 1, tzinfo=timezone.utc)
+        later = datetime(2027, 3, 1, tzinfo=timezone.utc)
         with tempfile.TemporaryDirectory() as tmp:
             with self.assertRaises(ValueError):
                 export(ROOT, Path(tmp) / "okf", later)
