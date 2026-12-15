@@ -14,7 +14,7 @@ sources:
   title: Dental Jobs and Temporary Dental Shifts
 - id: terms
   resource: https://tempfind.com/terms-of-use/
-  title: Terms of Use (Version 4, updated 2026-08-11)
+  title: Terms of Use (Version 5.2, updated 2026-12-01)
 generated:
   by: claude/okf-restructure
   at: '2026-11-12T13:55:00Z'
@@ -27,7 +27,7 @@ id: tempfind:destinations/provinces
 
 # Tempfind coverage by province
 
-The Tempfind Terms of Use apply to individuals residing in Canada and require users to live in a postal code region where Tempfind offers services. On tempfind.com, dedicated city staffing pages exist only in Ontario, Alberta and British Columbia. Role and job pages also exist for some localities in other provinces. A listing page does not by itself show that professionals or clinics are active there.[^hire][^jobs][^terms]
+The Tempfind Terms of Use address Canadian users and businesses and require users to reside or operate in a market Tempfind supports. On tempfind.com, dedicated city staffing pages exist only in Ontario, Alberta and British Columbia. Role and job pages also exist for some localities in other provinces. A listing page does not by itself show that professionals or clinics are active there.[^hire][^jobs][^terms]
 
 ## Provinces with dedicated city pages
 
@@ -54,4 +54,4 @@ Dental hygienists, dental assistants and dentists are regulated provincially, an
 
 [^hire]: Find and Book Dental Professionals, https://tempfind.com/professionals/, checked 2026-11-12.
 [^jobs]: Dental Jobs and Temporary Dental Shifts, https://tempfind.com/find-a-job/, checked 2026-11-12.
-[^terms]: Terms of Use (Version 4, updated 2026-08-11), https://tempfind.com/terms-of-use/, checked 2026-11-12.
+[^terms]: Terms of Use (Version 5.2, updated 2026-12-01), https://tempfind.com/terms-of-use/, checked 2026-12-15.

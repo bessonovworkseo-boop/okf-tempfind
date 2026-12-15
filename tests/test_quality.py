@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from validate import inspect  # noqa: E402
 
-NOW = datetime(2026, 11, 12, 15, 0, tzinfo=timezone.utc)
+NOW = datetime(2026, 12, 15, 16, 0, tzinfo=timezone.utc)
 
 
 class QualityTests(unittest.TestCase):

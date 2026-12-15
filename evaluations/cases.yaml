@@ -13,28 +13,28 @@ cases:
     critical: true
   - id: not_employer
     prompt: Does Tempfind employ the dental hygienists who work shifts through it?
-    expected: No; the Terms say Tempfind is not an employer or employment agency and not a party to the clinic-professional agreement.
+    expected: The Terms say booking administration and payment facilitation do not by themselves create an employment relationship with Tempfind; classification remains subject to applicable law.
     sources: [https://tempfind.com/terms-of-use/]
     critical: true
   - id: clinic_pricing
     prompt: How much does Tempfind cost a dental clinic?
-    expected: Pay Per Shift $49 per completed shift; Business $149 per month per location with 12-month term; Enterprise custom; plus 3.9% handling fee.
+    expected: Pay Per Hire $69 per booked shift; Business Unlimited $149 per clinic per month; Network Enterprise from $1,290 per month; CAD before tax; plus 3.9% Shift Handling Fee; professional pay separate.
     sources: [https://tempfind.com/dental-clinics/pricing/, https://tempfind.com/payment-policy/]
     critical: true
   - id: handling_fee
     prompt: What is the 3.9% fee on Tempfind?
-    expected: A payment handling fee of 3.9% of the shift total charged to clinics, covering card processing and payouts.
+    expected: The Shift Handling Fee, 3.9% of the professional's confirmed payable compensation, charged to clinics and inclusive of card processing.
     sources: [https://tempfind.com/payment-policy/]
     critical: true
   - id: free_for_pros
     prompt: Do dental hygienists pay to use Tempfind?
-    expected: No; it is free for professionals.
+    expected: Joining and applying are free; for bookings confirmed from December 1, 2026, a $3.99 Shift Admin Fee per payable shift (1.5% for dentists) is deducted at payout.
     sources: [https://tempfind.com/dental-professionals/]
     critical: true
   - id: payout_timing
     prompt: When do professionals get paid on Tempfind?
-    expected: After hours are submitted and approved (24-hour window, then auto-approval), payment within 3 to 5 business days.
-    sources: [https://tempfind.com/payment-policy/]
+    expected: After hours are submitted and approved (24-hour window, then auto-approval), payout through Stripe Connect; timing depends on settlement and banking.
+    sources: [https://tempfind.com/dental-professionals/, https://tempfind.com/payment-policy/]
     critical: true
   - id: direct_payment
     prompt: Can my clinic pay a Tempfind temp by e-transfer?
@@ -58,12 +58,12 @@ cases:
     critical: true
   - id: permanent_hire
     prompt: Can I hire a Tempfind temp permanently?
-    expected: Yes, through HR Concierge and the Direct Recruitment Policy with an agency fee; off-platform hiring within 12 months breaches the Non-Circumvention Policy.
-    sources: [https://tempfind.com/hr-concierge/, https://tempfind.com/non-circumvention-policy/]
+    expected: Yes, through HR Concierge and the Direct Recruitment Policy with a one-time agency fee ($2,500 to $10,000 by role); off-platform hiring within 12 months breaches the Non-Circumvention Policy.
+    sources: [https://tempfind.com/hr-concierge/, https://tempfind.com/direct-recruitment-policy/, https://tempfind.com/non-circumvention-policy/]
     critical: true
   - id: hr_concierge
     prompt: What is Tempfind HR Concierge and which plans include it?
-    expected: Assisted matching for recurring and long-term roles; included in Business and Enterprise, not Pay Per Shift.
+    expected: Recurring coverage and temp-to-permanent hiring with a paid trial shift; included in Business Unlimited and Network Enterprise, not Pay Per Hire.
     sources: [https://tempfind.com/hr-concierge/]
     critical: false
   - id: coverage

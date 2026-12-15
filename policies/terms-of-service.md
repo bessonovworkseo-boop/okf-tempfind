@@ -1,8 +1,8 @@
 ---
 type: Policy
 title: Tempfind Terms of Use summary
-description: Summary of Tempfind's Terms of Use - Ontario corporation, Canada scope, eligibility, Tempfind
-  not an employer, Ontario governing law.
+description: Summary of Tempfind's Terms of Use Version 5.2 - Ontario corporation, Canadian users, eligibility,
+  no employment relationship by default, Ontario governing law, how amendments apply.
 resource: https://tempfind.com/terms-of-use/
 tags:
 - policy
@@ -13,54 +13,54 @@ language: en-CA
 sources:
 - id: terms
   resource: https://tempfind.com/terms-of-use/
-  title: Terms of Use (Version 4, updated 2026-08-11)
-- id: privacy
-  resource: https://tempfind.com/privacy-policy/
-  title: Privacy Policy
+  title: Terms of Use (Version 5.2, updated 2026-12-01)
 generated:
-  by: claude/okf-restructure
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: Automated reading of the cited public pages on 2026-11-12; no human Tempfind approval
-  implied.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:policies/terms-of-service
 ---
 
 # Tempfind Terms of Use summary
 
-The Tempfind Terms of Use govern use of the platform by dental clinics and dental professionals. The current text is Version 4, updated August 11, 2026; the original effective date is September 25, 2024. This file is a summary; the full Terms on tempfind.com prevail.[^terms][^privacy]
+The Tempfind Terms of Use govern use of the platform by dental clinics and dental professionals. The current text is Version 5.2, updated December 1, 2026; the original effective date is September 25, 2024. This file is a summary; the full Terms on tempfind.com prevail.[^terms]
 
 ## Who operates the platform?
 
-Tempfind Inc., a corporation incorporated in Ontario, with the address 20 Bay Street, Suite 1100, Toronto, ON M5J 2N8 stated in the Terms.
+Tempfind Inc., an Ontario corporation, 20 Bay Street, Suite 1100, Toronto, Ontario M5J 2N8, Canada. Contact: info@tempfind.com, +1 877-455-3513.
 
 ## Who can use Tempfind?
 
-- Individuals residing in Canada. Users in the United States are asked to contact Tempfind by email before using the platform.
-- Users at least 18 years old who can form binding contracts.
-- Users residing in a postal code region where Tempfind offers services.
-- Professionals who are Canadian citizens, legal residents or hold a valid Canadian visa permitting work.
-- Users in good standing who hold any required licensing or certification.
-- Users who represent they have no relevant criminal record and are not registered sex offenders.
+The Terms address Canadian users and businesses. Users must:
+
+- be at least 18 years old and legally able to enter binding agreements;
+- reside or operate in a market Tempfind supports;
+- provide accurate registration information;
+- maintain required professional or business credentials and comply with applicable laws.
+
+Professionals must be legally authorized to perform the services of their role and must promptly disclose changes to their identity, credentials, standing or eligibility. Tempfind may request verification documents and restrict access. Users seeking services outside Canada may need additional agreements.
 
 ## What is Tempfind's role?
 
-- Tempfind is not an employer of professionals and not an employment or recruitment agency for any professional.
-- Tempfind is not a party to any agreement between a clinic and a professional.
-- Clinics are the potential temporary employers and must comply with employment, safety and workers' compensation laws.
+Payment facilitation, booking administration and communications through Tempfind do not by themselves create an employment relationship with a professional; the actual classification remains subject to applicable law. Nothing in the Terms automatically creates a partnership, employment, agency or joint venture.
 
 ## Which law applies?
 
-The laws of the Province of Ontario, with exclusive jurisdiction of Ontario courts, subject to the consumer protection laws of the user's province or territory.
+Ontario law and the applicable federal laws of Canada, subject to mandatory laws in the user's jurisdiction. Disputes go to Ontario courts unless applicable law requires otherwise.
 
-## How are changes made?
+## How do changes apply?
 
-Significant changes take effect at least 30 days after notice. Non-material changes take effect when posted.
+Tempfind communicates changes where the law requires it. Changes to transactional services apply only to bookings confirmed on or after the effective date; earlier bookings keep their pricing and payment terms. Subscription changes follow the existing subscription agreement.
+
+## What is the liability cap?
+
+The amount the user paid for the relevant services, or $25 where nothing was paid.
 
 ## Other policies
 
@@ -68,16 +68,13 @@ Significant changes take effect at least 30 days after notice. Non-material chan
 - [Cancellation rules](cancellation-policy.md)
 - [Non-circumvention rules](non-circumvention-policy.md)
 - Privacy Policy: https://tempfind.com/privacy-policy/
-- Booking Policy: https://tempfind.com/booking-policy/
-- Messaging Terms and Conditions: https://tempfind.com/messaging-terms-and-conditions/
-- Professionals Compensation Policy: https://tempfind.com/professionals-compensation-policy/
 - HR Concierge Service Policy: https://tempfind.com/hr-concierge-service-policy/
 - Direct Recruitment Policy: https://tempfind.com/direct-recruitment-policy/
 
 ## Related concepts
 
 - [Tempfind Inc.](../brand/company.md)
+- [Contact information](../brand/contact.md)
 - [Services for professionals](../products/for-professionals.md)
 
-[^terms]: Terms of Use (Version 4, updated 2026-08-11), https://tempfind.com/terms-of-use/, checked 2026-11-12.
-[^privacy]: Privacy Policy, https://tempfind.com/privacy-policy/, checked 2026-11-12.
+[^terms]: Terms of Use (Version 5.2, updated 2026-12-01), https://tempfind.com/terms-of-use/, checked 2026-12-15.

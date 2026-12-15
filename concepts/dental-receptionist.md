@@ -38,7 +38,7 @@ Dental clinics use Tempfind to book dental receptionists for temporary front-des
 
 Post a front-desk shift and accept an applicant, or search receptionist profiles and send a booking request. Profiles show experience, availability, languages, hourly rate and ratings. See [How Tempfind works](../guides/how-it-works.md).
 
-For a recurring or long-term receptionist, Business and Enterprise clinics can use [HR Concierge](../products/hr-concierge.md).
+For a recurring or long-term receptionist, clinics on Business Unlimited or Network Enterprise can use [HR Concierge](../products/hr-concierge.md).
 
 ## How does a receptionist find shifts?
 

@@ -40,5 +40,24 @@ AI assistants answer about Tempfind mainly from the HTML pages on tempfind.com, 
 | Medium | Near-duplicate blog posts; see [content overlap](content-overlap.md) | /blog/ | Merge and 301 | SEO |
 | Low | No Organization, Service or FAQPage JSON-LD reviewed for consistency with visible text | Templates | Use docs/schema as a reference | Developer |
 
+## Status on 2026-12-15
+
+Rechecked against live pages; see [the recheck](../../docs/review-2026-12-15.md).
+
+| Issue | Status |
+|---|---|
+| Five different clinic counts | Resolved: dated figures (798 clinics, 14,109 shifts) agree across pages; professional counts still differ (4,563 vs 9,200+) |
+| $99 Essential plan in fee article | Resolved: article now describes the Shift Handling Fee |
+| Two phone numbers | Resolved: +1 877-455-3513 everywhere reviewed |
+| Payout timing differs | Resolved: Stripe Connect wording on professionals page; policy no longer states days |
+| Direct payment articles | Open: "Paying Directly to the Professional" still listed in the Help Center |
+| Temporary only vs temp-to-perm | Open: role page FAQs still say permanent placements are not supported |
+| New: professional fee wording | /find-a-job/ says no fees for professionals; /dental-professionals/ describes the $3.99 Shift Admin Fee |
+| New: placement fee trigger | Payment Policy says per completed shift and per confirmed shift; pricing page says per booked shift |
+| New: break-even | "Cheaper from 3 shifts a month" vs FAQ "two or more shifts a month" on /dental-clinics/ |
+| New: US placeholders | Sacramento and New York menu links point to "#" |
+| New: metadata dates | Payment Policy og:updated_time 2024-09-25 vs effective 2026-12-01; Direct Recruitment Policy metadata 2026-08-06 vs 2026-12-01 |
+| Not rechecked | Comparison page, superlatives, policy meta descriptions, RN status, city slugs, blog overlap |
+
 [^crawl]: Crawl summary, ../../docs/checks/2026-11-12-crawl-summary.json.
 [^review]: Source review, ../../docs/review-2026-11-12.md.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export the public consumer bundle for https://tempfind.com/okf/.
+"""Export the public consumer bundle for https://tempfind.com/knowledge/.
 
 Includes only records with audience: public, status: stable, a `verified` entry,
 no review_required and a future stale_after. Links to records that are not exported

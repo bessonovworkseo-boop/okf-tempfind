@@ -23,7 +23,7 @@ The cases in `evaluations/cases.yaml` hold prompts, expected answers and sources
 | Mode | Setup | Measures |
 |---|---|---|
 | Open web | Ask the assistant with web search, no files | What public AI answers say today |
-| Bundle attached | Attach `dist/okf/` or point the assistant at `https://tempfind.com/okf/index.md` | Whether the bundle improves accuracy |
+| Bundle attached | Attach `dist/knowledge/` or point the assistant at `https://tempfind.com/knowledge/index.md` | Whether the bundle improves accuracy |
 | Baseline | No search, no files | Model prior knowledge |
 
 ## Procedure

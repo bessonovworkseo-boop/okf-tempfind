@@ -1,8 +1,8 @@
 ---
 type: Pricing
 title: Tempfind clinic plans and fees
-description: Tempfind pricing for dental clinics - Pay Per Shift at $49 per shift, Business at $149 per
-  month, custom Enterprise, plus a 3.9% payment handling fee.
+description: Tempfind pricing for dental clinics - Pay Per Hire at $69 per booked shift, Business Unlimited
+  at $149 per clinic per month, Network Enterprise from $1,290 per month, plus a 3.9% Shift Handling Fee.
 resource: https://tempfind.com/dental-clinics/pricing/
 tags:
 - pricing
@@ -14,77 +14,73 @@ language: en-CA
 sources:
 - id: pricing
   resource: https://tempfind.com/dental-clinics/pricing/
-  title: Dental Staffing Plans and Pricing
+  title: Dental Staffing Plans and Pricing (updated 2026-12-08)
 - id: payment
   resource: https://tempfind.com/payment-policy/
-  title: Payment Policy (Version 2.1)
+  title: Payment Policy (Version 3.2, effective 2026-12-01)
 - id: placement-fee
   resource: https://tempfind.com/help-center/for-clinics/what-is-tempfind-placement-fee/
-  title: What is Tempfinder fee and how is it billed?
+  title: What is Tempfind placement fee and how is it billed?
 generated:
-  by: claude/okf-restructure
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: Automated reading of the cited public pages on 2026-11-12; no human Tempfind approval implied.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:products/pricing
 ---
 
 # Tempfind clinic plans and fees
 
-Dental clinics pay Tempfind either per completed shift or through a monthly membership. Dental professionals pay nothing. Every shift paid through the platform also carries a 3.9% payment handling fee.[^pricing][^payment][^placement-fee]
+Dental clinics pay Tempfind either per booked shift (Pay Per Hire) or through a monthly membership (Business Unlimited or Network Enterprise). Prices are in Canadian dollars before tax. Professional pay is set per shift and is charged separately, together with a 3.9% Shift Handling Fee.[^pricing][^payment][^placement-fee]
 
 ## Which plans are available?
 
-| Plan | Price | Placement fee | Term | Locations |
+| Plan | Tempfind fee | Per-shift fee | Term | Locations |
 |---|---|---|---|---|
-| Pay Per Shift (also called Pay-Per-Hire) | $49 per completed shift | $49 per shift | No subscription | One location |
-| Business | $149 per month per location | $0 | 12-month minimum | One location per membership |
-| Enterprise | Custom | $0 | Per signed agreement | Multi-location practices and DSOs |
-| Essential (grandfathered) | $99 per month | $0 | Kept only while the subscription stays active | Closed to new clinics since June 30, 2025 |
-
-All prices are shown in dollars without a named currency; see [open questions](../governance/open-questions.md).
+| Pay Per Hire | No monthly fee | $69 per booked shift | No subscription | 1 location |
+| Business Unlimited | $149 per clinic per month | None, unlimited bookings | 12-month initial term | 1 location; extra locations $129 per month each |
+| Network Enterprise | From $1,290 per month (up to 10 locations at $129 each) | None, unlimited postings and bookings | Per agreement | Additional locations at custom pricing |
 
 ## What does each plan include?
 
-- **Pay Per Shift:** post jobs and accept candidates, request temps directly, chat with professionals, save favourite temps. No credit card needed to start.
-- **Business:** everything in Pay Per Shift plus unlimited temp shift hires, HR Concierge for long-term hires, a dedicated clinic success manager and priority support. Instant shift booking is listed as coming soon.
-- **Enterprise:** everything in Business plus volume-based discounts, shift payout and billing customization, a centralized admin dashboard and dedicated account management. Monthly performance reports are listed as coming soon.
+- **Pay Per Hire:** post shifts and send direct invitations, verified professionals and ratings, shifts, payments and invoices in one account, chat with confirmed professionals, payment to professionals through Tempfind, guided onboarding and fill support.
+- **Business Unlimited:** everything in Pay Per Hire plus a Clinic Success Manager, [HR Concierge](hr-concierge.md) for recurring coverage, multi-location dashboards and blocking professionals. In-app calling is listed as coming soon. Add-ons: Tempfind Payroll at $15 per temp per pay period, Internal Shift Marketplace (tailored).
+- **Network Enterprise:** everything in Business Unlimited plus delegated posting, regional dashboards and alerts, an internal workforce marketplace, payroll and HRIS integrations, custom workflows, consolidated weekly EFT invoicing and dedicated regional support.
 
-All plans include email and chat support.
+## When is a membership cheaper than Pay Per Hire?
 
-## Which plan fits which clinic?
-
-The pricing page suggests a monthly plan when a clinic expects roughly 20 or more temporary hires per year. Pay Per Shift fits occasional or seasonal needs.
+The pricing page states that Business Unlimited costs less from 3 shifts a month: 3 shifts at $69 is $207, compared with $149 for the membership.[^pricing]
 
 ## What other fees apply?
 
-- Payment handling fee: 3.9% of each shift total. Example: a $300 shift carries about $11.70. See [Payments and payouts](../policies/payment-policy.md).
-- Business plan early cancellation: $298 in months 1 to 10, $149 in month 11, none from month 12.
-- Non-circumvention and direct-hire fees. See [Non-circumvention rules](../policies/non-circumvention-policy.md).
+- **Shift Handling Fee:** 3.9% of the professional's confirmed payable compensation, charged to the clinic and inclusive of card processing. Example from the Payment Policy: 7 hours at $50 is $350, fee $13.65, total $363.65 before placement fees and taxes.[^payment][^placement-fee]
+- **Business plan early termination:** $298 in months 1 to 10, $149 in month 11, none from month 12.[^payment]
+- **Permanent hires:** a one-time Direct Hire Agency Fee. See [Permanent hiring FAQ](../faq/permanent-hiring.md).
+- **Off-platform arrangements:** circumvention fees. See [Non-circumvention rules](../policies/non-circumvention-policy.md).
 
-## How do renewals and plan changes work?
+## How do renewals and refunds work?
 
-- Subscriptions auto-renew unless cancelled at least 30 days before renewal. Reminders go out at least 7 days ahead.
-- Downgrades take effect immediately with no prorated refund.
-- Re-upgrading to Business restarts the 12-month commitment.
-- Clinics switch plans in the Billing section.
-- Tempfind gives at least 30 days' notice of price changes.
+- Membership fees are billed monthly in advance on the enrolment or renewal date.
+- Renewal cancellations must be submitted at least 30 days before the renewal date.
+- Subscription fees, placement fees and Shift Handling Fees are non-refundable unless the policy, an agreement or the law says otherwise. Unused subscription periods are not refunded pro rata.[^payment]
 
 ## Is there a free option for clinics?
 
-Pay Per Shift has no subscription fee and needs no card to start; fees apply per completed shift. Some pages mention a free trial and state that the job board route has no fee. The pricing page lists $49 per completed shift for Pay Per Shift; see [open questions](../governance/open-questions.md).
+Pay Per Hire has no monthly fee and nothing is charged in months without bookings. The pricing page invites clinics to try Tempfind "risk-free" but does not define a free trial.[^pricing]
 
 ## Related concepts
 
 - [Services for clinics](for-clinics.md)
 - [HR Concierge](hr-concierge.md)
 - [Payments and payouts](../policies/payment-policy.md)
+- [Cancellation rules](../policies/cancellation-policy.md)
+- [Pricing FAQ](../faq/pricing.md)
 
-[^pricing]: Dental Staffing Plans and Pricing, https://tempfind.com/dental-clinics/pricing/, checked 2026-11-12.
-[^payment]: Payment Policy (Version 2.1), https://tempfind.com/payment-policy/, checked 2026-11-12.
-[^placement-fee]: What is Tempfinder fee and how is it billed?, https://tempfind.com/help-center/for-clinics/what-is-tempfind-placement-fee/, checked 2026-11-12.
+[^pricing]: Dental Staffing Plans and Pricing (updated 2026-12-08), https://tempfind.com/dental-clinics/pricing/, checked 2026-12-15.
+[^payment]: Payment Policy (Version 3.2, effective 2026-12-01), https://tempfind.com/payment-policy/, checked 2026-12-15.
+[^placement-fee]: What is Tempfind placement fee and how is it billed?, https://tempfind.com/help-center/for-clinics/what-is-tempfind-placement-fee/, checked 2026-12-15.

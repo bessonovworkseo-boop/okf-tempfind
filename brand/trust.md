@@ -1,72 +1,82 @@
 ---
 type: Reference
 title: Tempfind trust sources and reported metrics
-description: Dated snapshot of company-reported Tempfind metrics, which differ across pages, plus routes for checking ratings and legal identity.
+description: Dated snapshot of company-reported Tempfind metrics, which differ across pages, plus routes for checking
+  ratings and legal identity.
 resource: https://tempfind.com/about-us/
-tags: [brand, trust, metrics]
+tags:
+- brand
+- trust
+- metrics
 language: en-CA
 sources:
+- id: terms
+  resource: https://tempfind.com/terms-of-use/
+  title: Terms of Use (Version 5.2, updated 2026-12-01)
 - id: home
   resource: https://tempfind.com/
   title: Homepage
 - id: clinics
   resource: https://tempfind.com/dental-clinics/
-  title: Hire Verified Dental Temps
+  title: For Dental Clinics
 - id: about
   resource: https://tempfind.com/about-us/
   title: About Us
 - id: ottawa
   resource: https://tempfind.com/dental-staffing-agency-ottawa/
   title: Dental Staffing Agency in Ottawa
+- id: professionals
+  resource: https://tempfind.com/dental-professionals/
+  title: For Dental Professionals
 - id: rdh
   resource: https://tempfind.com/professionals/registered-dental-hygienist/all-cities/
-  title: Hire Dental Hygienist
+  title: Hire Registered Dental Hygienists
 - id: da
   resource: https://tempfind.com/professionals/dental-assistant/all-cities/
   title: Hire Dental Assistants
-- id: terms
-  resource: https://tempfind.com/terms-of-use/
-  title: Terms of Use (Version 4, updated 2026-08-11)
 generated:
-  by: claude/okf-restructure
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: Automated reading of the cited public pages on 2026-11-12; records what pages state, not whether the figures are correct.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:brand/trust
 ---
 
 # Tempfind trust sources and reported metrics
 
-Verify Tempfind's identity through the Terms of Use: Tempfind Inc., incorporated in Ontario. Platform size figures on tempfind.com are company-reported, undated and inconsistent between pages, so none of them should be quoted as the size of Tempfind.[^terms][^home][^clinics][^about]
+Verify Tempfind's identity through the Terms of Use: Tempfind Inc., an Ontario corporation. Platform size figures on tempfind.com are company-reported. Since December 2026 the main pages show dated figures, but some figures still differ between pages, so quote them only with their page and date.[^terms][^home][^clinics][^about]
 
-## Company-reported figures, snapshot 2026-11-12
+## Company-reported figures, snapshot 2026-12-15
 
-| Figure as shown | Page | Scope stated on page |
+| Figure as shown | Page | Date shown on page |
 |---|---|---|
-| 10,715 dental clinics | Homepage | Not stated |
-| 20,000 shifts filled; 98% reliability rate; 79% of shifts by returning professionals | Homepage | Not stated |
-| 2,177 dental clinics | /dental-clinics/ | Not stated |
-| 2,000+ clinics across Canada | /dental-clinics/ meta description | Canada |
-| 1,100+ clinics; 1,300+ professionals; 300+ shifts filled monthly | /about-us/ | Not stated |
-| 10,340 dental clinics and professionals | /dental-staffing-agency-ottawa/ | Not stated whether Ottawa or platform-wide |
-| 2,695 registered dental hygienists | /professionals/registered-dental-hygienist/all-cities/ | Count shown in search |
-| 2,623 dental assistants | /professionals/dental-assistant/all-cities/ | Count shown in search |
+| 14,109 shifts completed; 798 clinics hired through Tempfind, 514 of them booked 3 or more shifts | Homepage, About Us, Ottawa page | December 15, 2026 (Ottawa page) |
+| 14,064 shifts completed; 796 clinics; 513 booked 3 or more shifts | /dental-clinics/ | December 14, 2026 |
+| 98% reliability score, under 2% last-minute cancellations | Homepage, /dental-clinics/, Ottawa page | As above |
+| $30.0M+ estimated production protected (labelled an estimate, not verified revenue) | Homepage, Ottawa page | As above |
+| $3.3M+ estimated professional earnings | Homepage, /dental-professionals/ | December 15, 2026 |
+| 4,563 or 4,564 professionals registered (both shown) | Homepage | Not stated |
+| 9,200+ registered dental professionals; 8 DSOs and multi-location organizations | About Us | Not stated |
+| 2,500+ careers; 2,500 shifts posted per month | /dental-professionals/ | December 15, 2026 |
+| 139 Ottawa dental clinics | Ottawa page | December 15, 2026 |
+| 4.6 Google rating | Homepage, /dental-clinics/, /dental-professionals/ | Not stated |
+| 1,833 registered dental hygienists; 1,345 dental assistants | Role search pages | Count shown in search |
 
-None of these figures carries a date, a definition (registered, active, verified) or a method.[^ottawa][^rdh][^da]
+The clinic and shift counts now agree across pages within one day. Professional counts still differ (4,563 on the homepage, 9,200+ on About Us).[^ottawa][^professionals][^rdh][^da]
 
 ## How to answer size questions
 
-Say that Tempfind publishes several different clinic counts and that no single dated figure is available. Point to the [open questions](../governance/open-questions.md) record. Use role search counts only as "shown on the role page on 2026-11-12".
+Quote the dated clinic and shift figures with their date, for example "Tempfind reports 798 clinics and 14,109 completed shifts as of December 15, 2026". For professionals, say that the site shows different counts. See [open questions](../governance/open-questions.md).
 
 ## Where to check independently
 
 - Legal identity: Tempfind Terms of Use, https://tempfind.com/terms-of-use/
-- App ratings: Tempfind listings on the Apple App Store and Google Play.
+- App ratings: Tempfind Dental Staffing on the Apple App Store and Google Play.
 - Company profile: https://www.linkedin.com/company/Tempfind
 
 ## Related records
@@ -74,10 +84,11 @@ Say that Tempfind publishes several different clinic counts and that no single d
 - [Company facts](company.md)
 - [Product description and wording rules](positioning.md)
 
-[^home]: Homepage, https://tempfind.com/, checked 2026-11-12.
-[^clinics]: Hire Verified Dental Temps, https://tempfind.com/dental-clinics/, checked 2026-11-12.
-[^about]: About Us, https://tempfind.com/about-us/, checked 2026-11-12.
-[^ottawa]: Dental Staffing Agency in Ottawa, https://tempfind.com/dental-staffing-agency-ottawa/, checked 2026-11-12.
-[^rdh]: Hire Dental Hygienist, https://tempfind.com/professionals/registered-dental-hygienist/all-cities/, checked 2026-11-12.
-[^da]: Hire Dental Assistants, https://tempfind.com/professionals/dental-assistant/all-cities/, checked 2026-11-12.
-[^terms]: Terms of Use (Version 4, updated 2026-08-11), https://tempfind.com/terms-of-use/, checked 2026-11-12.
+[^terms]: Terms of Use (Version 5.2, updated 2026-12-01), https://tempfind.com/terms-of-use/, checked 2026-12-15.
+[^home]: Homepage, https://tempfind.com/, checked 2026-12-15.
+[^clinics]: For Dental Clinics, https://tempfind.com/dental-clinics/, checked 2026-12-15.
+[^about]: About Us, https://tempfind.com/about-us/, checked 2026-12-15.
+[^ottawa]: Dental Staffing Agency in Ottawa, https://tempfind.com/dental-staffing-agency-ottawa/, checked 2026-12-15.
+[^professionals]: For Dental Professionals, https://tempfind.com/dental-professionals/, checked 2026-12-15.
+[^rdh]: Hire Registered Dental Hygienists, https://tempfind.com/professionals/registered-dental-hygienist/all-cities/, checked 2026-12-15.
+[^da]: Hire Dental Assistants, https://tempfind.com/professionals/dental-assistant/all-cities/, checked 2026-12-15.

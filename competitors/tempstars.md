@@ -55,10 +55,10 @@ Use this file for questions such as "Tempfind vs TempStars", "TempStars alternat
 
 | Criterion | Tempfind (see linked record) | TempStars (self-reported) |
 |---|---|---|
-| Clinic pricing model | $49 per shift, or $149 per month per location ([pricing](../products/pricing.md)) | $73 CAD per completed shift, no subscription |
+| Clinic pricing model | $69 per booked shift, or $149 per clinic per month ([pricing](../products/pricing.md), checked 2026-12-15) | $73 CAD per completed shift, no subscription |
 | Payment handling | Card payments through Tempfind, 3.9% handling fee ([payment policy](../policies/payment-policy.md)) | Direct payment by office, or Pay Now |
 | Roles for temp shifts | Hygienists, assistants, receptionists, dentists, office managers, floaters; RN status unclear ([concepts](../concepts/index.md)) | Hygienists, assistants, front desk and admin |
-| Long-term hiring | HR Concierge on Business and Enterprise ([HR Concierge](../products/hr-concierge.md)) | Job board with candidate unlock fee |
+| Long-term hiring | HR Concierge on Business Unlimited and Network Enterprise ([HR Concierge](../products/hr-concierge.md)) | Job board with candidate unlock fee |
 | Markets | Canada under Terms ([cities](../destinations/cities.md)) | Canada and listed US states |
 
 Compare only like-for-like items, with the date each fact was checked. Prices change.

@@ -1,8 +1,8 @@
 ---
 type: Policy
 title: Tempfind shift cancellation rules
-description: Shift cancellation rules on Tempfind - 48-hour notice for professionals, no-show consequences,
-  accountability deposit, and how clinics cancel shifts.
+description: Shift cancellation rules on Tempfind - 24-hour rule and 50% compensation for clinics, 48-hour
+  notice and 75% reliability rate for professionals, no-shows and the $500 accountability deposit.
 resource: https://tempfind.com/cancelation-policy/
 tags:
 - policy
@@ -11,73 +11,74 @@ tags:
 - reliability
 language: en-CA
 sources:
-- id: cancellation
-  resource: https://tempfind.com/cancelation-policy/
-  title: Shift Cancellation Policies (Version 2.1)
-- id: cancellation-pros
-  resource: https://tempfind.com/cancellation-policy-for-professionals/
-  title: Shift Cancellation Policy For Professionals (Version 2.0)
 - id: cancellation-clinics
   resource: https://tempfind.com/cancellation-policy-for-clinics/
-  title: Shift Cancellation Policy For Clinics
+  title: Shift Cancellation Policy For Clinics (Version 3.2, effective 2026-12-01)
+- id: cancellation-pros
+  resource: https://tempfind.com/cancellation-policy-for-professionals/
+  title: Shift Cancellation Policy For Professionals (Version 3.1, effective 2026-12-01)
 - id: help-cancel
   resource: https://tempfind.com/help-center/for-clinics/can-i-cancel-a-confirmed-shift/
   title: Can I cancel a confirmed shift?
 generated:
-  by: claude/okf-restructure
-  at: '2026-11-12T13:55:00Z'
+  by: claude/okf-recheck
+  at: '2026-12-15T15:00:00Z'
 status: stable
 audience: public
 verified:
 - by: claude/source-review
-  at: '2026-11-12T13:55:00Z'
-approval_scope: Automated reading of the cited public pages on 2026-11-12; no human Tempfind approval implied.
-stale_after: '2026-12-12T13:55:00Z'
+  at: '2026-12-15T15:00:00Z'
+approval_scope: Automated reading of the cited public pages on 2026-12-15; no human Tempfind approval implied.
+stale_after: '2027-01-14T15:00:00Z'
 id: tempfind:policies/cancellation-policy
 ---
 
 # Tempfind shift cancellation rules
 
-Tempfind has separate cancellation policies for professionals and for clinics. Professionals must cancel confirmed shifts on the platform at least 48 hours before the start time. Short-notice cancellations and no-shows lead to immediate deactivation of booking features.[^cancellation][^cancellation-pros][^cancellation-clinics][^help-cancel]
-
-## What are the rules for professionals?
-
-Source: Shift Cancellation Policy For Professionals, Version 2.0.
-
-- A standard cancellation needs at least 48 hours' notice before the shift start.
-- Cancellations must be submitted on the platform with a valid reason. Cancelling by phone, text or email counts as a no-show.
-- The first three standard cancellations are recorded on the profile and may lower search visibility. A fourth may trigger a review and an accountability deposit.
-- A cancellation with less than 48 hours' notice deactivates booking and application features immediately. Upcoming confirmed shifts are cancelled and reassigned.
-- A no-show leads to immediate account deactivation and reassignment of upcoming shifts.
-- Emergency documentation (medical note, government emergency document or equivalent) must be submitted within two calendar days.
-
-## What is the accountability deposit?
-
-At Tempfind's discretion, a professional may need to pay a $500 deposit to restore booking features. It is refunded after 10 completed shifts with no further cancellations or no-shows. A later cancellation or missed shift leads to permanent removal, and the deposit goes to the affected clinics.
-
-## Can decisions be appealed?
-
-Temporary deactivations can be appealed by email. Permanent removal cannot be appealed.
+Tempfind has separate cancellation policies for clinics and for professionals, both effective December 1, 2026. Clinics that cancel 24 hours or less before a shift pay the professional 50% of the confirmed compensation. Professionals must give at least 48 hours' notice and keep a reliability rate of at least 75%. All cancellations are made on the platform.[^cancellation-clinics][^cancellation-pros][^help-cancel]
 
 ## What are the rules for clinics?
 
-- Clinics cancel a confirmed shift in the Inbox: open the shift and select Cancel Shift.
-- The clinic policy covers notice periods, refunds and cancellation fees for confirmed shifts.
-- If a clinic cancels less than 24 hours before a shift, the professional may be eligible for cancellation compensation if they make good-faith efforts to find a comparable replacement shift.
+Source: Shift Cancellation Policy For Clinics, Version 3.2.
 
-Notice periods and compensation amounts for clinic cancellations are in the Shift Cancellation Policy for Clinics, which this record does not summarize; check https://tempfind.com/cancellation-policy-for-clinics/ before answering, and see [open questions](../governance/open-questions.md).
+| When the clinic cancels | Owed to the professional | Placement fee (Pay Per Hire) | Credit |
+|---|---|---|---|
+| More than 24 hours before start | Nothing | Full fee remains payable | One complimentary booking credit if the fee was fully paid |
+| 24 hours or less before start (exactly 24 hours counts as late) | 50% of the original confirmed payable compensation | Full fee remains payable | None |
+| After the professional reports | 100% of hours worked plus 50% of the remaining payable hours | Full fee remains payable | None |
 
-## What happens if a professional does not arrive?
+- Cancellations must be made through the platform; phone, email or text do not count unless Tempfind authorizes it.
+- The 50% compensation is owed even if the professional finds other work.
+- No late-cancellation compensation applies to a mutual cancellation agreed before the professional reports and documented in Tempfind's system.
+- Business Unlimited members pay no separate placement fee; compensation and Shift Handling Fees still apply.
+- Repeated late cancellations may lead to account restrictions.
 
-Help Center articles "What happens if the Professional did not show up for their shift?" and "What Should I Do When a Professional Didn't Arrive to Their Shift" describe the clinic-side steps; this record does not summarize them.
+Example from the Help Center: an 8-hour dental assistant shift at $30 per hour ($240) cancelled 24 hours or less before start costs $120 compensation, $4.68 handling and the $69 placement fee, $193.68 before tax.[^help-cancel]
+
+## What are the rules for professionals?
+
+Source: Shift Cancellation Policy For Professionals, Version 3.1.
+
+- A standard cancellation needs at least 48 hours' notice. Less notice is a short-notice cancellation.
+- Short-notice cancellations can lead to temporary suspension, reassignment of upcoming shifts and an account review. Supporting documents are due within 2 calendar days.
+- Cancelling a first confirmed shift leads to immediate suspension, whatever the notice. Reinstatement is considered only with medical or official emergency documentation submitted within 2 calendar days.
+- Unexplained no-shows are not tolerated and can lead to suspension and permanent removal after review.
+
+## What is the reliability rate?
+
+Completed shifts divided by completed shifts plus professional cancellations plus no-shows, times 100. The minimum is 75%. Clinic-initiated and mutually agreed cancellations do not count. A rate below 75% can lead to suspension, added monitoring or an eligibility review.[^cancellation-pros]
+
+## What is the accountability deposit?
+
+A $500 deposit may be required to restore privileges when the reliability rate is below 75% or after repeated short-notice cancellations or no-shows. It is refunded after 10 completed shifts without further cancellations or no-shows. Another cancellation or no-show after a deposit can lead to removal and forfeiture, subject to review.[^cancellation-pros]
 
 ## Related concepts
 
 - [Services for professionals](../products/for-professionals.md)
 - [Services for clinics](../products/for-clinics.md)
 - [Payments and payouts](payment-policy.md)
+- [Cancellations FAQ](../faq/cancellations.md)
 
-[^cancellation]: Shift Cancellation Policies (Version 2.1), https://tempfind.com/cancelation-policy/, checked 2026-11-12.
-[^cancellation-pros]: Shift Cancellation Policy For Professionals (Version 2.0), https://tempfind.com/cancellation-policy-for-professionals/, checked 2026-11-12.
-[^cancellation-clinics]: Shift Cancellation Policy For Clinics, https://tempfind.com/cancellation-policy-for-clinics/, checked 2026-11-12.
-[^help-cancel]: Can I cancel a confirmed shift?, https://tempfind.com/help-center/for-clinics/can-i-cancel-a-confirmed-shift/, checked 2026-11-12.
+[^cancellation-clinics]: Shift Cancellation Policy For Clinics (Version 3.2, effective 2026-12-01), https://tempfind.com/cancellation-policy-for-clinics/, checked 2026-12-15.
+[^cancellation-pros]: Shift Cancellation Policy For Professionals (Version 3.1, effective 2026-12-01), https://tempfind.com/cancellation-policy-for-professionals/, checked 2026-12-15.
+[^help-cancel]: Can I cancel a confirmed shift?, https://tempfind.com/help-center/for-clinics/can-i-cancel-a-confirmed-shift/, checked 2026-12-15.

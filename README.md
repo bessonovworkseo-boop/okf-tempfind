@@ -42,10 +42,10 @@ python -m unittest discover -s tests -v
 
 With a Screaming Frog `internal_html.csv` export, `python scripts/build.py --crawl internal_html.csv` refreshes the Help Center and blog lists, and `python scripts/validate.py --crawl internal_html.csv` flags any tempfind.com URL that is no longer a 200 indexable page. Validation does not prove factual accuracy.
 
-## Export for https://tempfind.com/okf/
+## Export for https://tempfind.com/knowledge/
 
 ```bash
-python scripts/export_public.py --out dist/okf
+python scripts/export_public.py --out dist/knowledge
 ```
 
 Only public, stable, verified and fresh records are exported. The export is a conformant OKF bundle with its own `index.md`, `log.md` and `manifest.json`. Records past `stale_after` drop out until they are rechecked. Deployment steps: [docs/publication.md](docs/publication.md).

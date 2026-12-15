@@ -5,6 +5,7 @@
 README.md
 brand/
   company.md
+  contact.md
   positioning.md
   trust.md
 citations/
@@ -38,6 +39,7 @@ docs/
   llms-txt-section.md
   publication.md
   review-2026-11-12.md
+  review-2026-12-15.md
   schema/
     faqpage.jsonld
     organization.jsonld
@@ -45,8 +47,8 @@ docs/
     service-professionals.jsonld
     website.jsonld
   server/
-    apache-okf.conf
-    nginx-okf.conf
+    apache-knowledge.conf
+    nginx-knowledge.conf
   site-follow-up.md
 evaluations/
   cases.yaml

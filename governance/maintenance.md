@@ -50,8 +50,8 @@ Versioned policies (Terms of Use, Payment Policy, cancellation and non-circumven
 ## Publication
 
 1. Run `python scripts/validate.py` and the tests.
-2. Run `python scripts/export_public.py --out dist/okf` to build the consumer bundle. Only `audience: public`, `status: stable`, verified and fresh records are exported; drafts and editorial files are excluded.
-3. Upload `dist/okf/` to `https://tempfind.com/okf/` and apply the server rules in [docs/server](../docs/server/apache-okf.conf).
+2. Run `python scripts/export_public.py --out dist/knowledge` to build the consumer bundle. Only `audience: public`, `status: stable`, verified and fresh records are exported; drafts and editorial files are excluded.
+3. Upload `dist/knowledge/` to `https://tempfind.com/knowledge/` and apply the server rules in [docs/server](../docs/server/apache-knowledge.conf).
 4. Add the bundle section to `/llms.txt`; see [docs/llms-txt-section.md](../docs/llms-txt-section.md).
 
 Publishing the bundle does not make any public model fetch, cite or learn from it. Google Search states it does not use such files for ranking or AI features. The bundle is a clean, sourced copy of facts; the HTML pages on tempfind.com remain the main source for search and AI answers.

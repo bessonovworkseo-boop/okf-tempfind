@@ -32,7 +32,7 @@ Dental clinics use Tempfind to find dental office managers and practice managers
 
 ## How does a clinic book an office manager?
 
-Post a shift or search office manager profiles and send a booking request. For a recurring or long-term manager, Business and Enterprise clinics can use [HR Concierge](../products/hr-concierge.md).
+Post a shift or search office manager profiles and send a booking request. For a recurring or long-term manager, Business Unlimited and Network Enterprise clinics can use [HR Concierge](../products/hr-concierge.md).
 
 ## How does an office manager find work?
 
