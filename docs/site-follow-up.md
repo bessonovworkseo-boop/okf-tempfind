@@ -15,6 +15,6 @@ The repository cannot change tempfind.com. These changes on the site would make 
 | Canonicalize city slugs and decide on US pages | Duplicates and out-of-market pages | SEO / Developer |
 | Merge near-duplicate blog posts | Self-competition on the same queries | SEO |
 | Add Organization, Service and FAQPage JSON-LD matching visible text | Machine-readable entity facts | Developer |
-| Deploy `/okf/` and update `/llms.txt` | Discoverable bundle | Developer / SEO |
+| Deploy `/knowledge/` and update `/llms.txt` | Discoverable bundle | Developer / SEO |
 
-No website deployment, crawl test of `/okf/` or AI answer benchmark has been run.
+No website deployment, crawl test of `/knowledge/` or AI answer benchmark has been run.
